@@ -11,8 +11,18 @@ $grey-color-dark:  #c9cdd2;
 
 @import "minima";
 
+/* Header: site name on the left, author on the right */
+.site-header .wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
 .site-title,
 .site-title:visited {
+  float: none;
   color: $grey-color;
 }
 
@@ -22,40 +32,31 @@ $grey-color-dark:  #c9cdd2;
 }
 
 .site-author {
-  float: right;
+  float: none;
   color: $grey-color-dark;
   font-size: 0.95rem;
-  line-height: $base-line-height * $base-font-size * 2.25;
+  white-space: nowrap;
 }
 
-@include media-query($on-palm) {
-  .site-author {
-    float: none;
-    clear: both;
-    display: block;
-    line-height: 1.5;
-    padding-bottom: 10px;
-  }
+/* Main title and subheadings stay white; Intro, Talk Summary and Learnings are orange */
+.page-content .post-title,
+.page-content .page-heading,
+.page-content .post-content h1,
+.page-content .home h1,
+.page-content .post-content h3,
+.page-content .post-content h4,
+.page-content .post-content h5,
+.page-content .post-content h6,
+.page-content .home h3,
+.page-content .home h4,
+.page-content .home h5,
+.page-content .home h6 {
+  color: $text-color !important;
 }
 
-.post-title,
-.page-heading,
-.post-content h1,
-.post-content h2,
-.home h1,
-.home h2 {
-  color: #ffb347;
-}
-
-.post-content h3,
-.post-content h4,
-.post-content h5,
-.post-content h6,
-.home h3,
-.home h4,
-.home h5,
-.home h6 {
-  color: $text-color;
+.page-content .post-content h2,
+.page-content .home h2 {
+  color: #ffb347 !important;
 }
 
 .site-footer {

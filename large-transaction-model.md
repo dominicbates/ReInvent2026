@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Day 1: Mastercard: Training a large transaction model on billions of transactions"
+title: "Mastercard: Training a large transaction model on billions of transactions"
 ---
 
 ## Intro

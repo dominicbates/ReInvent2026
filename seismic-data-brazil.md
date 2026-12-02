@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Day 1: In-Country HPC: How TGS processes seismic data on AWS Brazil"
+title: "In-Country HPC: How TGS processes seismic data on AWS Brazil"
 ---
 
 ## Intro

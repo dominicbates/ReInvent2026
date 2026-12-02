@@ -7,14 +7,14 @@ Jekyll, and this repo stays deliberately tiny:
 _config.yml          # site title, author + one-line theme
 index.md             # homepage
 *.md                 # one page per talk
-_includes/header.html # header: site title + author, no page nav
+_includes/           # header (site name + author) and head (cache-busted CSS)
 assets/main.scss     # dark navy palette and heading colours
 images/              # pictures used in the Markdown
 README.md            # this file (excluded from the site)
 ```
 
 There are **no custom page layouts and no Gemfile**. The only customisations are the theme
-config, a small header include, and the colour palette in `assets/main.scss`.
+config, the small includes, and the colour palette in `assets/main.scss`.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Day 3: Quantum Error Correction - Progress, Hardware, and What's Next"
+title: "Quantum Error Correction - Progress, Hardware, and What's Next"
 ---
 
 ## Intro

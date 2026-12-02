@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Day 2: How AI agents are changing the way engineering teams work"
+title: "How AI agents are changing the way engineering teams work"
 ---
 
 ## Intro

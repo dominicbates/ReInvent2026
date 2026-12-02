@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Day 1: Modeling Human Preference: Pairwise Battles to Agentic Systems"
+title: "Modeling Human Preference: Pairwise Battles to Agentic Systems"
 ---
 
 ## Intro

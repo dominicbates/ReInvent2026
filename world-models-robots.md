@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Day 3: World models for indoor robots: what breaks and why"
+title: "World models for indoor robots: what breaks and why"
 ---
 
 ## Intro
