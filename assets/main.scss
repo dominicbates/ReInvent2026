@@ -31,6 +31,18 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+@include media-query($on-palm) {
+  .site-header .wrapper {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
 }
 
 .site-title,
