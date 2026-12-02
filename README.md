@@ -4,15 +4,17 @@ Write Markdown, push to GitHub, get a website. GitHub Pages builds the site for 
 Jekyll, and this repo stays deliberately tiny:
 
 ```
-_config.yml     # site title + one-line theme
-index.md        # homepage
-*.md            # one page per talk
-images/         # pictures used in the Markdown
-README.md       # this file (excluded from the site)
+_config.yml          # site title, author + one-line theme
+index.md             # homepage
+*.md                 # one page per talk
+_includes/header.html # header: site title + author, no page nav
+assets/main.scss     # dark navy palette and heading colours
+images/              # pictures used in the Markdown
+README.md            # this file (excluded from the site)
 ```
 
-There are **no layouts, no CSS, no Gemfile, and no front matter to maintain**. The only
-config is a title and `theme: minima`, which is a theme GitHub Pages already has installed.
+There are **no custom page layouts and no Gemfile**. The only customisations are the theme
+config, a small header include, and the colour palette in `assets/main.scss`.
 
 ---
 
@@ -44,26 +46,38 @@ Do **not** add a `.nojekyll` file. GitHub Pages needs Jekyll to turn the Markdow
 
 ## Add a new page
 
-Create a file such as `talk3.md` in the repo root and start it with a heading:
+Create a file such as `talk3.md` in the repo root and start it with a title in the front
+matter, then use `##` for the main sections:
 
 ```markdown
-# Talk 3 — My New Talk
+---
+title: "Day 4: My New Talk"
+---
 
-Notes go here.
+## Intro
+
+A short summary of the talk.
+
+## Talk Summary
+
+The generated summary goes here.
+
+## Learnings
+
+- **Learning name.** What to take away.
 ```
+
+The front matter title is rendered once by the theme. Do not also add a `#` heading at the
+top of the file, or the title will appear twice.
 
 Then link to it from any page, using the `.md` filename:
 
 ```markdown
-[Talk 3 — My New Talk](talk3.md)
+[Day 4: My New Talk](talk3.md)
 ```
 
-GitHub Pages automatically changes that link to `talk3.html` for you. That's it — no config
-changes, no list of pages to update.
-
-The first `# Heading` in each file is used as the page title, and the theme automatically
-lists every titled page in the top navigation. So a new page shows up in the menu too, with
-zero extra work. You don't need any `---` front matter.
+GitHub Pages automatically changes that link to `talk3.html` for you. The header shows only
+the site name and author, so add new talks to `index.md` to make them easy to find.
 
 ---
 

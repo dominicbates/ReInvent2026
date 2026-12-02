@@ -1,4 +1,5 @@
 title: AWS re:Invent 2026
+author: Dom Bates
 description: My notes and findings from AWS re:Invent 2026.
 
 # A built-in GitHub Pages theme. No install or build step needed.
@@ -7,3 +8,7 @@ theme: minima
 # Keep the repo README out of the published website.
 exclude:
   - README.md
+
+# Titles come from each page's front matter, so they are rendered once by the layout.
+titles_from_headings:
+  enabled: false

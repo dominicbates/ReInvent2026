@@ -1,4 +1,6 @@
-# AWS re:Invent 2026: My Notes
+---
+layout: home
+---
 
 <!-- TODO: Add a proper summary of AWS re:Invent 2026 here. -->
 

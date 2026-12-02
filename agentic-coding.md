@@ -1,8 +1,13 @@
-# Day 2: How AI agents are changing the way engineering teams work
+---
+layout: page
+title: "Day 2: How AI agents are changing the way engineering teams work"
+---
+
+## Intro
 
 This was a Q&A session between Darko at AWS and Angie Jones, VP of the Agentic AI Foundation and formerly VP of Agentic Engineering at Block. It covers how to drive enterprise-wide agent adoption, how the engineering role is changing, and the practical systems, standards and safeguards needed to get reliable results from agents. A summary of the main elements and learnings is presented below.
 
-## Content
+## Talk Summary
 
 ### How did you first experience this shift towards agents?
 
@@ -52,7 +57,7 @@ Angie's biggest concern is over-reliance on agents, such as companies assuming t
 
 For Angie, it's one where agents handle the routine work so engineers can focus on the important, difficult problems. That needs guardrails and rich context, including a "world model" of the business, its customers and, at Block, 25,000 repos and how services connect. Speed isn't the point. The real prize is autonomy, with teams able to build features directly for customers and to listen to them closely.
 
-## Learnings to take away
+## Learnings
 
 - **Humans stay accountable and in the loop.** If woken in the middle of the night, you should be able to explain how all parts of your application work (auth, logging, data handling) even if agents wrote the code. Don't become someone who just hits "accept"; retain a clear view of what the codebase and product are becoming, not just individual PRs.
 - **Build a good, bespoke system around the agent.** Consistent results come from a well-defined workflow, reusable skills, instructions (e.g. `AGENTS.md` in the repo), shared MCP servers and open standards. The setup should give the agent important knowledge while keeping the human focused on high-level planning, customers, scalability and requirements.

@@ -1,8 +1,13 @@
-# Day 3: World models for indoor robots: what breaks and why
+---
+layout: page
+title: "Day 3: World models for indoor robots: what breaks and why"
+---
+
+## Intro
 
 This was a talk by Andrea Thomas (Diligent Robotics) with AWS collaborators about building a trajectory-conditioned lidar world model for a hospital robot fleet. It covers the project setup, the key modelling decisions (starting with lidar, borrowing DeepMind's Genie recipe and fixing the data pipeline), and why validation loss and rotation were misleading. A summary of the main elements and learnings is presented below.
 
-## Content
+## Talk Summary
 
 ### Context
 
@@ -21,7 +26,7 @@ AWS offered to train a world model in a 10-week collaboration. The model had 40M
 - **Don't trust validation loss.** Picking checkpoints by validation loss selected a worse model, so they judged models on visualised predictions instead. Splitting by hospital also meant the test set covered unseen sites.
 - **Give the model a map.** Turning was the main failure. Adding a static map (the "atlas") stored in memory, where every tile is available to attention, let the model know which part of the map it is looking at.
 
-## Learnings to take away
+## Learnings
 
 - **Apply good data science practice consistently.** The talk is a good example of fundamentals that are often skipped (and which I would always advocate for): evaluation designed around real-world use (splitting by hospital rather than randomly, judging models on visualised predictions rather than loss alone), a deliberately simple starting point to build understanding (lidar only), pragmatic debugging, and architecture and training changes driven by analysis of failures. We should follow the same steps in our own projects.
 - **Profile before scaling up training.** For large GPU training projects, we should do efficiency checks before committing to a full run (e.g. is the GPU well utilised? Is it waiting on the CPU or data loading? Are there memory read bottlenecks?). Here, GPUs were idle ~91% of the time due to file loading, and fixing sampling cut epochs from 58 to 7 minutes. The [seismic data talk](seismic-data-brazil.md) made a similar point. A standard check procedure in our own projects is probably a good idea.
