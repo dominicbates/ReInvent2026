@@ -21,7 +21,7 @@ Given hundreds of thousands of preferences, an LLM is used to generate criteria 
 
 As I understand it, the method has LLMs pull out low-level trait ideas from example preferences, then merges them hierarchically using embeddings and further LLM passes, filtering out duplicates and anything that isn't a genuine trait. The resulting traits are then treated as objective explanations for why people prefer one response over another. I have a few reservations. First, the whole pipeline rests on an LLM's judgement about which traits exist. Second, it assumes traits mean the same thing to everyone, when "well structured" to one person could easily be "poorly structured" to another. Third, it effectively optimises for the average person. I'd argue the better approach is to model people and traits jointly, since individuals weight different aspects differently, and a single model could capture both at once.
 
-## Learnings
+## Suggested Learnings (Dom)
 
 - **Model users and traits jointly.** The trait extraction pipeline is a useful way to turn pairwise preference data into interpretable dimensions, but it models preference at the population level. An interesting avenue would be modelling users and traits jointly (perhaps in a shared latent space), to better reflect real usage, capture different kinds of people's preferences, and give a more actionable output for analysis and optimisation.
 - **Add Bayesian uncertainty handling.** Bayesian methods could add value when the number of ratings or scores is very low, or when comparing different versions or kinds of models, by factoring in uncertainty properly.

@@ -18,6 +18,8 @@ body {
 
 /* Header: site name on the left, author on the right */
 .site-header {
+  min-height: 0;
+  padding: 1rem 0;
   border-top: 0;
   border-bottom: 1px solid $grey-color-light;
   background-color: $background-color;
@@ -62,7 +64,7 @@ body {
   line-height: 1.2;
 }
 
-/* Section titles: Intro, Talk Summary, Learnings */
+/* Section titles: Intro, Talk Summary, Suggested Learnings (Dom) */
 .page-content .post-content h2,
 .page-content .home h2 {
   color: #1f4e79 !important;

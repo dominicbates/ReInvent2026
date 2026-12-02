@@ -21,7 +21,7 @@ Quantum adds a complication: there are two error types, bit flips and phase flip
 
 Quantum hardware today sits at the high-error end of the curve, and the hope is that error rates fall as QEC matures, with two milestones marking progress: the MegaQuop (a million reliable operations) and the GigaQuop (a billion). On the industry side, QuEra announced Libra, with 256 logical (error-corrected) qubits and over 1 million logical operations, which would reach the MegaQuop milestone, and it is due on Amazon Braket in 2028. Error rate details are still to be announced, and these will be a key number to watch, along with how much physical-qubit overhead the roadmaps really require.
 
-## Learnings
+## Suggested Learnings (Dom)
 
 - **Plan for quantum-secure encryption today.** There are no immediate application learnings, but quantum will become very important once qubit counts and error correction reach the scale needed for industry applications. Quantum-secure encryption is worth considering now, since future quantum computers could potentially decrypt data we are sending today.
 - **Watch error rates and overhead, not just qubit counts.** The key numbers to track are logical error rates and the physical-qubit overhead required by each roadmap.

@@ -21,7 +21,7 @@ The sequential LTM is an encoder trained on a card's whole transaction history, 
 
 Against XGBoost baselines (still to be proven in market), the sequential model found ~30% more hidden SMEs on consumer cards, improved merchant churn prediction by 7pp and spend forecasting by 16pp. The real-time model improved fraud detection, catching more high-value fraud, with the strongest gains on US corporate cards. On AWS, three compute patterns demand elastic capacity: bursty large-batch pre-training, spiky experimentation and evaluation, and steadier inference. Key learnings were that learned embeddings beat hand-built features, that decoder models predicting individual transactions are harder and need different approaches from the sequential ones, and that the benefits are faster time to market, less duplicated effort, easier governance and better performance. For other tabular problems, the transferable ideas are field-level tokenisation with hierarchical handling of high-cardinality fields, field-level masked pre-training, and a decayed state for real-time use.
 
-## Learnings
+## Suggested Learnings (Dom)
 
 - **Foundation models for specialised data.** Are there applications for this kind of foundational model on our own specific or niche data, such as audio, images, networking or AI detection? There may be opportunities here.
 - **Learn from productionised MLOps.** Mastercard's highly productionised pipeline for ingesting new models, fine-tuning, feature stores and data preprocessing is a useful reference, and could benefit us or our customers.

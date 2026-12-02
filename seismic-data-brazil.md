@@ -21,7 +21,7 @@ The workload is highly erratic: geophysicists test on small samples, optimise, t
 
 Newer GPUs shift bottlenecks: on H200s the GPU finished instantly and sat idle waiting for CPU-side data preparation. The fix was decoupling CPU and GPU work, running CPU instances (on spot), GPU instances and S3 in parallel, and releasing GPUs when idle so they can be shared across jobs, improving GPU efficiency by at least 10%. The main takeaway: you can't simply lift and shift to the cloud without costs ballooning. Per the abstract, running in Brazil also gives TGS tax benefits under the ReData regime and a reusable in-country architecture for data residency needs.
 
-## Learnings
+## Suggested Learnings (Dom)
 
 - **Optimise before lift-and-shift.** Moving to the cloud without re-architecting can work, but the cost balloons. Data locality, cross-region transfer charges and instance choice all need deliberate design.
 - **Profile the CPU/GPU balance as hardware changes.** On H200s the GPU idled waiting for CPU-side data preparation. Decoupling CPU and GPU work raised GPU efficiency by at least 10%.

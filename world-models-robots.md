@@ -26,7 +26,7 @@ AWS offered to train a world model in a 10-week collaboration. The model had 40M
 - **Don't trust validation loss.** Picking checkpoints by validation loss selected a worse model, so they judged models on visualised predictions instead. Splitting by hospital also meant the test set covered unseen sites.
 - **Give the model a map.** Turning was the main failure. Adding a static map (the "atlas") stored in memory, where every tile is available to attention, let the model know which part of the map it is looking at.
 
-## Learnings
+## Suggested Learnings (Dom)
 
 - **Apply good data science practice consistently.** The talk is a good example of fundamentals that are often skipped (and which I would always advocate for): evaluation designed around real-world use (splitting by hospital rather than randomly, judging models on visualised predictions rather than loss alone), a deliberately simple starting point to build understanding (lidar only), pragmatic debugging, and architecture and training changes driven by analysis of failures. We should follow the same steps in our own projects.
 - **Profile before scaling up training.** For large GPU training projects, we should do efficiency checks before committing to a full run (e.g. is the GPU well utilised? Is it waiting on the CPU or data loading? Are there memory read bottlenecks?). Here, GPUs were idle ~91% of the time due to file loading, and fixing sampling cut epochs from 58 to 7 minutes. The [seismic data talk](seismic-data-brazil.md) made a similar point. A standard check procedure in our own projects is probably a good idea.

@@ -62,7 +62,7 @@ A short summary of the talk.
 
 The generated summary goes here.
 
-## Learnings
+## Suggested Learnings (Dom)
 
 - **Learning name.** What to take away.
 ```

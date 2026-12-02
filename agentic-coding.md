@@ -57,7 +57,7 @@ Angie's biggest concern is over-reliance on agents, such as companies assuming t
 
 For Angie, it's one where agents handle the routine work so engineers can focus on the important, difficult problems. That needs guardrails and rich context, including a "world model" of the business, its customers and, at Block, 25,000 repos and how services connect. Speed isn't the point. The real prize is autonomy, with teams able to build features directly for customers and to listen to them closely.
 
-## Learnings
+## Suggested Learnings (Dom)
 
 - **Humans stay accountable and in the loop.** If woken in the middle of the night, you should be able to explain how all parts of your application work (auth, logging, data handling) even if agents wrote the code. Don't become someone who just hits "accept"; retain a clear view of what the codebase and product are becoming, not just individual PRs.
 - **Build a good, bespoke system around the agent.** Consistent results come from a well-defined workflow, reusable skills, instructions (e.g. `AGENTS.md` in the repo), shared MCP servers and open standards. The setup should give the agent important knowledge while keeping the human focused on high-level planning, customers, scalability and requirements.
