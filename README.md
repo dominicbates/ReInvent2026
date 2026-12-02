@@ -6,9 +6,7 @@ Jekyll, and this repo stays deliberately tiny:
 ```
 _config.yml     # site title + one-line theme
 index.md        # homepage
-talk1.md        # a talk
-talk2.md        # another talk
-analysis.md     # stats page
+*.md            # one page per talk
 images/         # pictures used in the Markdown
 README.md       # this file (excluded from the site)
 ```
@@ -88,12 +86,11 @@ alt text.
 All pages are in the same folder, so a link is just the filename:
 
 ```markdown
-[Talk 1](talk1.md)
-[Analysis](analysis.md)
+[Human Preference](human-preference.md)
 [Home](index.md)
 ```
 
-See `index.md`, `talk1.md`, and `analysis.md` for working examples.
+See `index.md` and any of the talk pages for working examples.
 
 ---
 
