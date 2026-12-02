@@ -97,6 +97,17 @@ See `index.md`, `talk1.md`, and `analysis.md` for working examples.
 
 ---
 
+## Dark mode
+
+The dark palette is defined in `assets/main.scss`, a tiny override of the theme's default
+colors. It sets the background, text, link, and border colors, then re-imports minima. To
+change the look, edit the hex values at the top of that file.
+
+GitHub Pages uses minima 2.5.1, which has no built-in dark skin, so this override is what
+turns the site dark. If you switch to a different theme later, delete `assets/main.scss`.
+
+---
+
 ## Optional: local preview
 
 You don't need this — GitHub builds the site for you. If you want to preview locally, install

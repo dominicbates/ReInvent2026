@@ -1,0 +1,29 @@
+---
+---
+
+$text-color:       #e6e8eb;
+$background-color: #121417;
+$brand-color:      #a78bfa;
+
+$grey-color:       #9aa0a6;
+$grey-color-light: #2a2f36;
+$grey-color-dark:  #c9cdd2;
+
+@import "minima";
+
+.site-header {
+  border-top-color: #3a3f47;
+}
+
+pre,
+code {
+  background-color: #1b1f24;
+  border-color: #2f353d;
+}
+
+.highlight,
+.highlight pre,
+.highlight code {
+  background-color: #eef;
+  color: #111;
+}
