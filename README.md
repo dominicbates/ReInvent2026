@@ -8,7 +8,7 @@ _config.yml          # site title, author + one-line theme
 index.md             # homepage
 *.md                 # one page per talk
 _includes/           # header (site name + author) and head (cache-busted CSS)
-assets/main.scss     # dark navy palette and heading colours
+assets/main.scss     # light palette and heading hierarchy
 images/              # pictures used in the Markdown
 README.md            # this file (excluded from the site)
 ```
@@ -108,14 +108,15 @@ See `index.md` and any of the talk pages for working examples.
 
 ---
 
-## Dark mode
+## Theme and colours
 
-The dark palette is defined in `assets/main.scss`, a tiny override of the theme's default
-colors. It sets the background, text, link, and border colors, then re-imports minima. To
-change the look, edit the hex values at the top of that file.
+The palette and heading hierarchy are defined in `assets/main.scss`, a small override of the
+theme's defaults. The main title is dark, section titles are navy blue with a subtle rule,
+subtitles are bold dark grey, and body text is dark grey on white. To change the look, edit
+the values at the top of that file.
 
-GitHub Pages uses minima 2.5.1, which has no built-in dark skin, so this override is what
-turns the site dark. If you switch to a different theme later, delete `assets/main.scss`.
+GitHub Pages uses minima 2.5.1. If you switch to a different theme later, delete
+`assets/main.scss`.
 
 ---
 

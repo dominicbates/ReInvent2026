@@ -1,17 +1,28 @@
 ---
 ---
 
-$text-color:       #f5f7fa;
-$background-color: #0b1b2b;
-$brand-color:      #ff9900;
+$text-color:       #24292f;
+$background-color: #ffffff;
+$brand-color:      #0969da;
 
-$grey-color:       #9aa0a6;
-$grey-color-light: #1f3447;
-$grey-color-dark:  #c9cdd2;
+$grey-color:       #57606a;
+$grey-color-light: #d0d7de;
+$grey-color-dark:  #1f2328;
 
 @import "minima";
 
+/* Base typography */
+body {
+  line-height: 1.7;
+}
+
 /* Header: site name on the left, author on the right */
+.site-header {
+  border-top: 0;
+  border-bottom: 1px solid $grey-color-light;
+  background-color: $background-color;
+}
+
 .site-header .wrapper {
   display: flex;
   flex-wrap: wrap;
@@ -23,7 +34,11 @@ $grey-color-dark:  #c9cdd2;
 .site-title,
 .site-title:visited {
   float: none;
-  color: $grey-color;
+  color: $grey-color-dark;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.5;
 }
 
 .site-title:hover {
@@ -33,16 +48,31 @@ $grey-color-dark:  #c9cdd2;
 
 .site-author {
   float: none;
-  color: $grey-color-dark;
-  font-size: 0.95rem;
+  color: $grey-color;
+  font-size: 0.9rem;
   white-space: nowrap;
 }
 
-/* Main title and subheadings stay white; Intro, Talk Summary and Learnings are orange */
+/* Main talk title */
 .page-content .post-title,
-.page-content .page-heading,
-.page-content .post-content h1,
-.page-content .home h1,
+.page-content .page-heading {
+  color: $grey-color-dark !important;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* Section titles: Intro, Talk Summary, Learnings */
+.page-content .post-content h2,
+.page-content .home h2 {
+  color: #1f4e79 !important;
+  font-weight: 600;
+  border-bottom: 1px solid $grey-color-light;
+  padding-bottom: 0.3rem;
+  margin-top: 2rem;
+}
+
+/* Subtitles */
 .page-content .post-content h3,
 .page-content .post-content h4,
 .page-content .post-content h5,
@@ -52,26 +82,38 @@ $grey-color-dark:  #c9cdd2;
 .page-content .home h5,
 .page-content .home h6 {
   color: $text-color !important;
+  font-weight: 600;
 }
 
-.page-content .post-content h2,
-.page-content .home h2 {
-  color: #ffb347 !important;
+.page-content {
+  color: $text-color;
 }
 
+.post-header {
+  margin-bottom: 2rem;
+}
+
+/* Footer */
 .site-footer {
-  border-top-color: $grey-color-light;
+  border-top: 1px solid $grey-color-light;
+  color: $grey-color;
 }
 
+.footer-heading {
+  color: $grey-color-dark;
+  font-weight: 600;
+}
+
+/* Code */
 pre,
 code {
-  background-color: #121f2e;
-  border-color: #24384d;
+  background-color: #f6f8fa;
+  border-color: $grey-color-light;
 }
 
 .highlight,
 .highlight pre,
 .highlight code {
-  background-color: #eef;
-  color: #111;
+  background-color: #f6f8fa;
+  color: $text-color;
 }
