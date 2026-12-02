@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-label="Bar chart of conference attendance from 2022 to 2026">
+  <style>
+    .axis { stroke: #94a3b8; stroke-width: 1.5; }
+    .grid { stroke: #e2e8f0; stroke-width: 1; }
+    .bar { fill: #7c3aed; }
+    .bar:hover { fill: #6d28d9; }
+    .value { font-family: Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #3b0764; }
+    .year { font-family: Helvetica, Arial, sans-serif; font-size: 14px; fill: #475569; }
+    .title { font-family: Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 700; fill: #1e293b; }
+    .ytick { font-family: Helvetica, Arial, sans-serif; font-size: 11px; fill: #94a3b8; }
+  </style>
+  <rect width="800" height="420" fill="#ffffff"/>
+  <text class="title" x="400" y="40" text-anchor="middle">Conference attendance by year</text>
+
+  <!-- y grid and labels (0 to 5000, step 1000) -->
+  <g>
+    <line class="grid" x1="100" y1="360" x2="740" y2="360"/>
+    <line class="grid" x1="100" y1="300" x2="740" y2="300"/>
+    <line class="grid" x1="100" y1="240" x2="740" y2="240"/>
+    <line class="grid" x1="100" y1="180" x2="740" y2="180"/>
+    <line class="grid" x1="100" y1="120" x2="740" y2="120"/>
+    <line class="grid" x1="100" y1="60" x2="740" y2="60"/>
+    <text class="ytick" x="88" y="364" text-anchor="end">0</text>
+    <text class="ytick" x="88" y="304" text-anchor="end">1k</text>
+    <text class="ytick" x="88" y="244" text-anchor="end">2k</text>
+    <text class="ytick" x="88" y="184" text-anchor="end">3k</text>
+    <text class="ytick" x="88" y="124" text-anchor="end">4k</text>
+    <text class="ytick" x="88" y="64" text-anchor="end">5k</text>
+  </g>
+
+  <!-- bars: height = attendees / 5000 * 300; baseline y=360 -->
+  <!-- 1850 -> 111 ; 2600 -> 156 ; 3400 -> 204 ; 4100 -> 246 ; 4750 -> 285 -->
+  <rect class="bar" x="140" y="249" width="72" height="111" rx="6"/>
+  <rect class="bar" x="260" y="204" width="72" height="156" rx="6"/>
+  <rect class="bar" x="380" y="156" width="72" height="204" rx="6"/>
+  <rect class="bar" x="500" y="114" width="72" height="246" rx="6"/>
+  <rect class="bar" x="620" y="75" width="72" height="285" rx="6"/>
+
+  <text class="value" x="176" y="240" text-anchor="middle">1,850</text>
+  <text class="value" x="296" y="195" text-anchor="middle">2,600</text>
+  <text class="value" x="416" y="147" text-anchor="middle">3,400</text>
+  <text class="value" x="536" y="105" text-anchor="middle">4,100</text>
+  <text class="value" x="656" y="66" text-anchor="middle">4,750</text>
+
+  <text class="year" x="176" y="382" text-anchor="middle">2022</text>
+  <text class="year" x="296" y="382" text-anchor="middle">2023</text>
+  <text class="year" x="416" y="382" text-anchor="middle">2024</text>
+  <text class="year" x="536" y="382" text-anchor="middle">2025</text>
+  <text class="year" x="656" y="382" text-anchor="middle">2026</text>
+
+  <line class="axis" x1="100" y1="360" x2="740" y2="360"/>
+  <line class="axis" x1="100" y1="60" x2="100" y2="360"/>
+</svg>

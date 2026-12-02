@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="Illustration of a conference stage and audience">
+  <defs>
+    <linearGradient id="hallBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="hallScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#hallBg)"/>
+  <rect x="80" y="36" width="640" height="238" rx="16" fill="#0f172a" opacity="0.55"/>
+  <rect x="140" y="66" width="520" height="178" rx="10" fill="url(#hallScreen)" opacity="0.92"/>
+  <text x="400" y="146" font-family="Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#0b1020" text-anchor="middle">CONFERENCE 2026</text>
+  <text x="400" y="182" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#0b1020" text-anchor="middle" opacity="0.85">Keynotes · Talks · Workshops</text>
+  <g fill="#0b1020" opacity="0.35">
+    <circle cx="200" cy="300" r="18"/>
+    <circle cx="280" cy="300" r="18"/>
+    <circle cx="360" cy="300" r="18"/>
+    <circle cx="440" cy="300" r="18"/>
+    <circle cx="520" cy="300" r="18"/>
+    <circle cx="600" cy="300" r="18"/>
+    <circle cx="240" cy="350" r="22"/>
+    <circle cx="330" cy="350" r="22"/>
+    <circle cx="420" cy="350" r="22"/>
+    <circle cx="510" cy="350" r="22"/>
+    <circle cx="600" cy="350" r="22"/>
+  </g>
+</svg>

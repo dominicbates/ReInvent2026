@@ -1,0 +1,9 @@
+title: Conference Notes 2026
+description: My notes and findings from the conference.
+
+# A built-in GitHub Pages theme. No install or build step needed.
+theme: minima
+
+# Keep the repo README out of the published website.
+exclude:
+  - README.md
