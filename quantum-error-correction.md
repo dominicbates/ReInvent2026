@@ -13,9 +13,19 @@ This was a talk by applied scientists at AWS on the state of quantum error corre
 
 Early computers like ENIAC and the Bell Model V were error-prone (ENIAC's vacuum tubes failed daily) and needed manual intervention to fix mistakes. Richard Hamming, frustrated at losing weekend runs to faults when no operators were around, asked why a machine that can detect errors can't also correct them. The answer is parity checks using mod-2 arithmetic (1+1=0). A syndrome measurement runs these checks, and a non-zero syndrome signals an error and, via a lookup table, points to where it is. The Hamming code is the natural next step, using more elaborate parity checks to locate and fix a single flipped bit. Reliable error correction is what eventually enabled large-scale simulation and AI on classical machines.
 
+<figure class="talk-image">
+  <img loading="lazy" src="images/quantum-error-correction/image1.jpg" alt="Progress of error correction, classical in blue and quantum top right">
+  <figcaption>Progress of error correction: classical (blue) vs quantum (top right).</figcaption>
+</figure>
+
 ### Quantum error correction
 
 Quantum adds a complication: there are two error types, bit flips and phase flips, so two sets of parity checks are needed. Hz catches bit flips and Hx catches phase flips. Codes built this way are called CSS codes, a family that includes surface codes and colour codes. The Steane code (the [[7,1]] code) is the canonical example: it reuses the classical Hamming matrix for both Hx and Hz, and decodes both syndromes with the same Hamming lookup table. Its limitation is that it can only correct a single error. More redundancy helps, but is costly: reaching a 10⁻³ physical qubit error rate requires on the order of 100 physical qubits per logical qubit.
+
+<figure class="talk-image">
+  <img loading="lazy" src="images/quantum-error-correction/image2.jpg" alt="Classical versus quantum error correction approach">
+  <figcaption>Classical vs quantum error correction approach.</figcaption>
+</figure>
 
 ### Outlook
 

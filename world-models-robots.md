@@ -26,6 +26,11 @@ AWS offered to train a world model in a 10-week collaboration. The model had 40M
 - **Don't trust validation loss.** Picking checkpoints by validation loss selected a worse model, so they judged models on visualised predictions instead. Splitting by hospital also meant the test set covered unseen sites.
 - **Give the model a map.** Turning was the main failure. Adding a static map (the "atlas") stored in memory, where every tile is available to attention, let the model know which part of the map it is looking at.
 
+<figure class="talk-image">
+  <img loading="lazy" src="images/world-models-robots/image1.jpg" alt="The team's key learnings from the project">
+  <figcaption>The team's key learnings from the project.</figcaption>
+</figure>
+
 ## Suggested Learnings (Dom)
 
 - **Apply good data science practice consistently.** The talk is a good example of fundamentals that are often skipped (and which I would always advocate for): evaluation designed around real-world use (splitting by hospital rather than randomly, judging models on visualised predictions rather than loss alone), a deliberately simple starting point to build understanding (lidar only), pragmatic debugging, and architecture and training changes driven by analysis of failures. We should follow the same steps in our own projects.

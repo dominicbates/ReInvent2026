@@ -83,11 +83,14 @@ the site name and author, so add new talks to `index.md` to make them easy to fi
 
 ## Add an image
 
-Put the file in `images/` and reference it with a relative path:
+Each talk has its own folder under `images/`, for example `images/human-preference/`. Put
+the image there and reference it from the matching Markdown page:
 
 ```markdown
-![Short description of the image](images/my-photo.png)
+![Short description of the image](images/human-preference/my-photo.png)
 ```
+
+All pages live in the repo root, so always start the path with `images/`.
 
 All pages in this template live in the same folder, so the path is always `images/...`.
 The example images are SVGs; PNG, JPG, and WebP work identically. Always include useful

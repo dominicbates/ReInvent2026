@@ -13,6 +13,11 @@ This was a talk from TGS about processing large seismic datasets on AWS in Brazi
 
 TGS processes seismic data, which works like an ultrasound for the earth: sound waves from survey ships reflect back from up to ~20km below the ocean floor and become 3D images that interpreters use to decide where to drill. A single survey generates 100TB to 1PB of raw data, and TGS holds ~8PB from Brazil alone, so processing needs huge GPU and CPU capacity. Building on-prem would have taken ~20 months to first image versus days on AWS. Because moving petabytes is the main bottleneck, TGS migrated the later pipeline stages (the "tail") first and kept dependent steps in the same region to avoid constantly shipping data across regions. A 100Gbps link connects Houston to AWS, and cross-region transfer charges were a painful lesson. Moving from Lustre to S3 also meant rethinking workflows, since S3 objects can't be edited in place.
 
+<figure class="talk-image">
+  <img loading="lazy" src="images/seismic-data-brazil/image1.jpg" alt="Example of raw and processed seismic data">
+  <figcaption>Example of what raw and processed seismic data looks like.</figcaption>
+</figure>
+
 ### Capacity and cost
 
 The workload is highly erratic: geophysicists test on small samples, optimise, then launch full jobs, so demand swings from zero to hundreds of GPUs ("more mountain than river"). On-demand is too expensive, long-term reservations are hard to justify, and spot alone isn't reliable. TGS forecasts a few months ahead and buys EC2 Capacity Blocks per project, avoiding multi-year commitments. They also jumped straight from on-prem V100s to H200 (P5e) instead of stepping through A100s, since algorithms don't upgrade easily across chip generations.

@@ -13,9 +13,19 @@ This was a talk given by AWS researchers about how we can model human preference
 
 Preference over LLM output isn't about factual correctness; it's about what humans actually prefer, which varies with expertise, culture and expectations. Conventional preference learning models the probability a user prefers response A over B, and is used in post-training, model evaluation and leaderboards. The limitation is that it tells you what is preferred but not why. As frontier models improve, the differences between responses become more subtle, so telling them apart gets harder. Criteria-based scoring (rather than binary) is one option, but criteria are usually extracted by a judge, so it's unclear which ones matter most, and they don't generalise well across tasks. "Be helpful" is too generic to be useful, so the goal is policy-level rubrics (traits) that are specific enough to be meaningful across tasks.
 
+<figure class="talk-image">
+  <img loading="lazy" src="images/human-preference/image1.jpg" alt="Example of multiple correct responses">
+  <figcaption>Example of multiple “correct” responses.</figcaption>
+</figure>
+
 ### Learning traits
 
 Given hundreds of thousands of preferences, an LLM is used to generate criteria explaining why one response was chosen over another. These are embedded and clustered, and each cluster is rewritten as a merged criterion, repeating hierarchically until nothing more can be merged. The top k traits are then selected by maximising expected information gain, so 100k preferences are distilled into a small set of traits that explain them. This yields a preference vector showing which traits a model is optimising for. The traits can also be used as rewards or judges in RL, for evaluations, or as dimensions on a leaderboard. Traits aren't a one-time exercise but a measurement instrument, so they need auditing (e.g. checks for inconsistency).
+
+<figure class="talk-image">
+  <img loading="lazy" src="images/human-preference/image2.jpg" alt="Trait extraction pipeline">
+  <figcaption>Trait extraction pipeline.</figcaption>
+</figure>
 
 ### My take
 

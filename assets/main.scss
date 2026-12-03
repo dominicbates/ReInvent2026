@@ -76,6 +76,27 @@ body {
   line-height: 1.2;
 }
 
+/* Talk images */
+.talk-image {
+  max-width: 40rem;
+  margin: 1.75rem auto;
+}
+
+.talk-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid $grey-color-light;
+}
+
+.talk-image figcaption {
+  margin-top: 0.5rem;
+  color: $grey-color;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
 /* Section titles: Intro, Talk Summary, Suggested Learnings (Dom) */
 .page-content .post-content h2,
 .page-content .home h2 {
