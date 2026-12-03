@@ -1,5 +1,6 @@
 ---
 layout: home
+title: "re:Invent Blog"
 ---
 
 This blog summarises my experiences and learnings from AWS re:Invent 2026. I have written up summaries of each talk, along with some pictures, and tried to extract key learnings from each one. I.e. what can we take from this as data scientists / ML engineers or AI strategists?
@@ -19,6 +20,8 @@ Attendees also appear to come from a wide range of industries (AWS, public secto
 ## Key themes
 
 ## Talks
+
+This is not an exhaustive list of all the talks (there were also keynotes and other discussions), but I have included summaries of the ones I found most interesting and where there are potential learnings.
 
 ### Day 1
 
