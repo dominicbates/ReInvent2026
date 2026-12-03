@@ -9,8 +9,9 @@ This blog summarises some of my experiences and learnings at AWS re:Invent 2026.
 
 AWS re:Invent is Amazon's annual conference, with 60,000 people descending on Vegas for more than 2,000 talks across five days and five venues. Historically it focused on core cloud infrastructure (compute, storage, databases and networking), but has grown significantly in size recently, and has become a showcase for Amazons latests announcements, with generative AI, agents and managed AI services being a clear focus in recent years.
 
-<figure class="home-logo">
+<figure class="home-logo-pair">
   <img src="images/image1.jpeg" alt="AWS logo">
+  <img src="images/image2.jpeg" alt="AWS re:Invent 2026">
 </figure>
 
 Attendees are a mixture of software engineers, ML/AI engineers and leaders and managers of data-centric and engineering teams. There are a *small* number of fellow data scientists and academic researchers, however the focus is definitely more engineering. I met people from a wide range of industries (public sector, finance, healthcare, startups and large consumer brands) and from a wide Lots of people are from the US, as expected, but there are also large number of people from India, Japan and the UK (amongst many other European countries and the Americas).
@@ -19,13 +20,35 @@ In general it has been a great way to meet other people across vastly different 
 
 ## Conference Themes
 
+The talks I chose to attend were naturally very aligned to academic research and data science, but also to agentic coding and AI adoption. However, I think there are a lot of more general learnings from within these which might be interesting to a range of individuals. Below I’ve summarise some of the most interesting talks, but feel free to read my full detailed summaries and learnings for each talk.
+
+
+
 {ANALYSIS OF KEYWORDS}
 
 - Agentic coding, agents and software factories
 - Services announcements and marketing (AKA please spin up some costs for us)
 - Quantum
 
-## Talks
+
+### Agentic Coding
+
+Agentic coding was obviously the big focus of the whole conference, appearing in some form within pretty much all the talks, AWS product announcements, and pretty much every company was advertising some kind of agent-aligned service. I tried to avoid the marketing hype, but went to a few talks discussing how we can adopt AI.
+
+[LINK TO FIRST AGENTIC Q AND A PAGE] was an open discussion around agents within engineering teams, with two senior engineers and managers. There was a lot of interesting pragmatic discussion here, with some useful suggestions such as {SHORT SUMMARY OF KEY INSIGHTS}. I also attended the Kiro 
+
+### Quantum Computing
+
+Another theme I saw pup up was arounduantum computing.
+
+Compared to 5-10 years ago (when I was) it seems industry is starting to think more proactively around this becoming a reality
+
+### ...
+
+Another theme I saw pup up was arounduantum computing.
+
+
+
 
 ## Learnings
 
@@ -79,5 +102,8 @@ This is not an exhaustive list of all the talks (there were also keynotes and ot
 - [World models for indoor robots: what breaks and why](world-models-robots.md)
 
 ### Day 4
+
+- [Mastering agentic development: skills, custom agents, and steering](mastering-agentic-development.md)
+- [Building better quantum computers with digital twins](quantum-digital-twins.md)
 
 ### Day 5
