@@ -64,13 +64,21 @@ For Angie, it's one where agents handle the routine work so engineers can focus 
 
 ## Suggested Learnings (Dom)
 
-- **Humans stay accountable and in the loop.** If woken in the middle of the night, you should be able to explain how all parts of your application work (auth, logging, data handling) even if agents wrote the code. Don't become someone who just hits "accept"; retain a clear view of what the codebase and product are becoming, not just individual PRs.
-- **Build a good, bespoke system around the agent.** Consistent results come from a well-defined workflow, reusable skills, instructions (e.g. `AGENTS.md` in the repo), shared MCP servers and open standards. The setup should give the agent important knowledge while keeping the human focused on high-level planning, customers, scalability and requirements.
-- **Use evals and tests to safeguard non-deterministic systems.** Don't just ask a model to "write some tests", as models are weak at this. Use thoughtful evals and tests to compare models, validate agent behaviour and catch problems, and stay involved so you can verify the code does what it should even if you didn't write every line.
-- **Give agents a "world model" of the business.** Services, repos, customers and how they connect are important context.
-- **Don't use AI where deterministic tools will do.** Linting, formatting, validation and routing should use existing tools or small decision models, not an LLM.
-- **Choose the right-sized model.** The most expensive model isn't always needed; test whether a smaller or lighter model performs well enough, especially at scale.
-- **Start with champions, not a mandate.** A small group of influential builders can demonstrate value and bring others along.
+#### 1. Humans stay accountable and in the loop.
+If woken up in the middle of the night, *you should* be able to explain how all parts of your application work (auth, logging, data handling) even if agents wrote the code. We should not become people who just hit "accept". Rather we should ensure we retain a clear view of what the codebase and product are becoming.
+
+#### 2. Building a good, bespoke, system around the agent and a positive workflow is key
+Consistent results come from a well-defined workflow, along with reusable skills, instructions (e.g. AGENTS.md in the repo), shared MCP servers and open standards. Your setup and workflow should give the agent important knowledge it needs to perform its task, *but also* make sure you are part of the decision-making process and allow you to focus on the most important elements of the process (e.g. high level planning of new features, customers, scalability, requirements etc.)
+
+#### 3. Evals and tests are the safeguard for non-deterministic systems.
+Don't just ask a model to "write some tests", as models are weak at this. Use thoughtful evals and tests to compare models, validate agent behaviour and catch problems with the codebase or test whether new features actually work. Being involved in these tests ensures you understand the code and can verify that it does what it is supposed to, even if you did not write every line.
+
+#### Other
+- A good setup gives agents a "world model" of the business: services, repos, customers and how they connect.
+- The engineering role is moving up a level, not disappearing.
+- The most expensive model isn't always needed. Test whether a smaller or lighter model performs well enough, especially at scale.
+- Don't use AI where deterministic tools will do. Linting, formatting, validation and routing should use existing tools or small decision models, not an LLM. This is more robust, cheaper and faster.
+- Start with a small group of champions, not a mandate. And others will see progress.
 
 ---
 
