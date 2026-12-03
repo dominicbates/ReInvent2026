@@ -2,7 +2,21 @@
 layout: home
 ---
 
-<!-- TODO: Add a proper summary of AWS re:Invent 2026 here. -->
+<figure class="home-logo">
+  <img src="images/image1.jpg" alt="AWS logo">
+</figure>
+
+This blog summarises my experiences and learnings from AWS re:Invent 2026. I have written up summaries of each talk, along with some pictures, and tried to extract key learnings from each one. I.e. what can we take from this as data scientists / ML engineers or AI strategists?
+
+## AWS re:Invent
+
+AWS re:Invent is Amazon's annual conference, with 60,000 people descending on Vegas for more than 2,000 talks across five days and five venues. Historically it focused on core cloud infrastructure (compute, storage, databases and networking), but has grown significantly in size recently, and has become a showcase for Amazon's latest announcements, with generative AI, agents and managed AI services being a clear focus in recent years.
+
+From my conversations waiting in queues, conversations in the (colossal) lunch halls, and meeting people at socials and talks, attendees seem to be a mixture of software engineers, ML/AI engineers along with some leaders and managers of data-centric teams. I met a *small* number of fellow data scientists and academic researchers, however these individuals are definitely in the minority (and mostly giving the talks).
+
+Attendees also appear to come from a wide range of industries (AWS, public sector, finance, healthcare, startups and large consumer brands). Lots of people are from the US, as expected, but there are also large numbers of people from India, Japan and the UK (amongst many other European countries and the Americas).
+
+## Key themes
 
 ## Talks
 
@@ -20,3 +34,5 @@ layout: home
 
 - [Quantum Error Correction - Progress, Hardware, and What's Next](quantum-error-correction.md)
 - [World models for indoor robots: what breaks and why](world-models-robots.md)
+
+## Learnings for Us

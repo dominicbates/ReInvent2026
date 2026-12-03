@@ -38,6 +38,10 @@ body {
   padding-right: 2rem;
 }
 
+.site-header .wrapper::after {
+  content: none;
+}
+
 @include media-query($on-palm) {
   .site-header .wrapper {
     padding-left: 1rem;
@@ -74,6 +78,18 @@ body {
   font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
+}
+
+/* Home page logo */
+.home-logo {
+  max-width: 16rem;
+  margin: 0 auto 1.5rem;
+}
+
+.home-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* Talk images */
