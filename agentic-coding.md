@@ -8,7 +8,7 @@ title: "How AI agents are changing the way engineering teams work"
 This was a Q&A session between Darko at AWS and Angie Jones, VP of the Agentic AI Foundation and formerly VP of Agentic Engineering at Block. It covers how to drive enterprise-wide agent adoption, how the engineering role is changing, and the practical systems, standards and safeguards needed to get reliable results from agents. A summary of the main elements and learnings is presented below.
 
 <figure class="talk-image">
-  <img loading="lazy" src="images/agentic-coding/image1.png" alt="The session was an informal Q&amp;A and discussion">
+  <img loading="lazy" src="images/agentic-coding/image1.jpg" alt="The session was an informal Q&amp;A and discussion">
   <figcaption>The session was an informal Q&amp;A and discussion.</figcaption>
 </figure>
 
