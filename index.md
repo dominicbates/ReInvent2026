@@ -17,7 +17,7 @@ Attendees are a mixture of software engineers, ML/AI engineers and leaders and m
 
 In general it has been a great way to meet other people across vastly different industries, understand the sentiment of others in the field, and gain an understand of what AI companies and researchers are focusing on in 2026/27.
 
-## Key themes
+## Conference Themes
 
 {ANALYSIS OF KEYWORDS}
 
@@ -27,7 +27,7 @@ In general it has been a great way to meet other people across vastly different 
 
 ## Talks
 
-## Learnings for Us
+## Learnings
 
 ### Learnings: Agentic Coding (A Pragmatic View)
 
