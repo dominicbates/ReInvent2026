@@ -3,7 +3,7 @@ layout: home
 ---
 
 <figure class="home-logo">
-  <img src="images/image1.jpg" alt="AWS logo">
+  <img src="images/image1.jpeg" alt="AWS logo">
 </figure>
 
 This blog summarises my experiences and learnings from AWS re:Invent 2026. I have written up summaries of each talk, along with some pictures, and tried to extract key learnings from each one. I.e. what can we take from this as data scientists / ML engineers or AI strategists?
