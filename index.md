@@ -21,6 +21,10 @@ Attendees also appear to come from a wide range of industries (AWS, public secto
 
 ## Talks
 
+## Learnings for Us
+
+## All Talks
+
 This is not an exhaustive list of all the talks (there were also keynotes and other discussions), but I have included summaries of the ones I found most interesting and where there are potential learnings.
 
 ### Day 1
@@ -37,5 +41,3 @@ This is not an exhaustive list of all the talks (there were also keynotes and ot
 
 - [Quantum Error Correction - Progress, Hardware, and What's Next](quantum-error-correction.md)
 - [World models for indoor robots: what breaks and why](world-models-robots.md)
-
-## Learnings for Us
