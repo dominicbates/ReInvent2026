@@ -5,7 +5,7 @@ title: "re:Invent Blog"
 
 This blog summarises some of my experiences and learnings at AWS re:Invent 2026.  I have I have written up summaries of each talk, along with some pictures and tried to extract key learnings from each one. I.e. what can we take from this as data scientists / ML engineers or AI strategists?
 
-## What is AWS re:Invent?
+## 1. What is AWS re:Invent?
 
 AWS re:Invent is Amazon's annual conference, with 60,000 people descending on Vegas for more than 2,000 talks across five days and five venues. Historically it focused on core cloud infrastructure (compute, storage, databases and networking), but has grown significantly in size recently, and has become a showcase for Amazons latests announcements, with generative AI, agents and managed AI services being a clear focus in recent years.
 
@@ -17,7 +17,7 @@ Attendees are a mixture of software engineers, ML/AI engineers and leaders and m
 
 In general it has been a great way to meet other people across vastly different industries, understand the sentiment of others in the field, and gain an understand of what AI companies and researchers are focusing on in 2026/27.
 
-## Key themes
+## 2. Key themes
 
 {ANALYSIS OF KEYWORDS}
 
@@ -25,11 +25,11 @@ In general it has been a great way to meet other people across vastly different 
 - Services announcements and marketing (AKA please spin up some costs for us)
 - Quantum
 
-## Talks
+## 3. Talks
 
-## Learnings for Us
+## 4. Learnings for Us
 
-### Agentic Coding (A Pragmatic View)
+### 4.1 Agentic Coding (A Pragmatic View)
 
 Within speakers and attendees of the conference (and even within AWS engineers), I saw a dramatic spectrum of sentiment towards agentic coding, with some individuals  proposing that fully-automated software factories are the future (e.g. via Kiro Crew), with little human intervention, and some more pragmatic in their approach, suggesting we need a balance of agentic automation *along with* human guidance.
 
@@ -45,8 +45,21 @@ The speakers I most engaged with and respected presented a pragmatic view, under
 
 I think the AWS misunderstand some of industry coding (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no unwritten down industry/domain knowledge). For software engineering within more complex environments, and for data scientists and researchers, retaining deep knowledge of the code, being able to explain what it is doing, and being able to validate any assumptions made against domain understanding is extremely important. For this reason I think the correct solution is quite different, and, at least for the moment, should require. AWS also have a vested interest in complex multi-agent software factories, as this is this best way to spin up costs and ensure customers lose track of spend, so worth taking this into account.
 
+## 4.2 Data Science and ML Engineering Learnings
 
-## All Talks
+I think as a data scientist, AI researcher or ML engineers, there are perhaps some things I would pull out from the talks:
+- High quality, pragmatic scientific approach creates quality output. I saw in multiple talks, great examples of skills I see often ignored e.g. [...]
+- Agent tools and common store very useful. Should be using agents for [...]
+- A small amount of time spent optimisation for foundational models and large training runs can save lots of time and money
+
+
+### 4.3 Strategy and Future
+
+- Quantum: Should be thinking about this and how this will influence out specific industry, and getting ourselves “quantum-ready”
+- 
+
+
+## 5. All Talks
 
 This is not an exhaustive list of all the talks (there were also keynotes and other discussions), but I have included summaries of the ones I found most interesting and where there are potential learnings.
 
