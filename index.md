@@ -31,7 +31,7 @@ The talks I chose to attend were naturally aligned to my interests as a data sci
 - Quantum
 
 
-### Agentic Coding
+### Agents & Agentic Engineering
 
 Agentic coding was obviously the big focus of the whole conference, appearing in some form within pretty much all the talks, AWS product announcements, and pretty much every company was advertising some kind of agent-aligned service. I tried to avoid the marketing hype, but went to a few talks discussing how we can adopt AI.
 
