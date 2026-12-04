@@ -7,20 +7,20 @@ This blog summarises some of my experiences and learnings at AWS re:Invent 2026.
 
 ## What is AWS re:Invent?
 
-AWS re:Invent is Amazon's annual conference, with 60,000 people descending on Vegas for more than 2,000 talks across five days and five venues. Historically it focused on core cloud infrastructure (compute, storage, databases and networking), but has grown significantly in size recently, and has become a showcase for Amazons latests announcements, with generative AI, agents and managed AI services being a clear focus in recent years.
+re:Invent is AWS's annual conference, with roughly 60,000 people descending on Vegas for more than 2,000 talks across five days and five hotel venues. Historically it focused more on core cloud infrastructure and engineering, but has grown significantly in size, and is now a showcase for Amazons latests announcements and services, with generative AI, agents and managed AI services being a clear focus in recent years.
 
 <figure class="home-logo-pair">
   <img src="images/image1.jpeg" alt="AWS logo">
   <img src="images/image2.jpeg" alt="AWS re:Invent 2026">
 </figure>
 
-Attendees are a mixture of software engineers, ML/AI engineers and leaders and managers of data-centric and engineering teams. There are a *small* number of fellow data scientists and academic researchers, however the focus is definitely more engineering. I met people from a wide range of industries (public sector, finance, healthcare, startups and large consumer brands) and from a wide Lots of people are from the US, as expected, but there are also large number of people from India, Japan and the UK (amongst many other European countries and the Americas).
+Attendees are a mixture of software engineers, ML/AI engineers and leaders within data-centric and engineering teams. There were a *small* number of fellow data scientists and academic researchers, however the focus is definitely more engineering. I also saw people from a wide range of industries (public sector, finance, healthcare, startups and large consumer brands) and from a variety of regions (lots from the US, as expected, but also large numbers of people from India, Japan and the UK, amongst many other European countries and the Americas).
 
-In general it has been a great way to meet other people across vastly different industries, understand the sentiment of others in the field, and gain an understand of what AI companies and researchers are focusing on in 2026/27.
+In general re:Invent has been a lot of fun, and has been a great way to interact with people across vastly different industries, understand the sentiment of others in the field, and gain an understand of what AI companies and researchers are focusing on in 2026/27.
 
 ## Conference Themes
 
-The talks I chose to attend were naturally very aligned to academic research and data science, but also to agentic coding and AI adoption. However, I think there are a lot of more general learnings from within these which might be interesting to a range of individuals. Below I’ve summarise some of the most interesting talks, but feel free to read my full detailed summaries and learnings for each talk.
+The talks I chose to attend were naturally aligned to my interests as a data scientist / researcher, but also I was interested in learning more about how others are utilising agentic coding agents and how businesses have adapted. I think there are a lot of more general learnings that might be relevant to a range of individuals. Below I’ve summarise some of the most interesting talks, but feel free to read my full detailed summaries and learnings for each talk.
 
 
 
@@ -82,28 +82,28 @@ I think as a data scientist, AI researcher or ML engineers, there are perhaps so
 - 
 
 
-## All Talks
+## Talks Index
 
 This is not an exhaustive list of all the talks (there were also keynotes and other discussions), but I have included summaries of the ones I found most interesting and where there are potential learnings.
 
-### Day 1
+#### Day 1
 
 - [Modeling Human Preference: Pairwise Battles to Agentic Systems](human-preference.md)
 - [Mastercard: Training a large transaction model on billions of transactions](large-transaction-model.md)
 - [In-Country HPC: How TGS processes seismic data on AWS Brazil](seismic-data-brazil.md)
 
-### Day 2
+#### Day 2
 
 - [How AI agents are changing the way engineering teams work](agentic-coding.md)
 
-### Day 3
+#### Day 3
 
 - [Quantum Error Correction - Progress, Hardware, and What's Next](quantum-error-correction.md)
 - [World models for indoor robots: what breaks and why](world-models-robots.md)
 
-### Day 4
+#### Day 4
 
 - [Mastering agentic development: skills, custom agents, and steering](mastering-agentic-development.md)
 - [Building better quantum computers with digital twins](quantum-digital-twins.md)
 
-### Day 5
+#### Day 5
