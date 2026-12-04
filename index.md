@@ -5,6 +5,8 @@ title: "re:Invent Blog"
 
 This blog summarises some of my experiences and learnings at AWS re:Invent 2026.  I have I have written up summaries of each talk, along with some pictures and tried to extract key learnings from each one. I.e. what can we take from this as data scientists / ML engineers or AI strategists?
 
+**Contents:** [What is re:Invent](#what-is-aws-reinvent) · [Conference Themes](#conference-themes) · [Learnings](#learnings) · [Talks Index](#talks-index)
+
 ## What is AWS re:Invent?
 
 re:Invent is AWS's annual conference, with roughly 60,000 people descending on Vegas for more than 2,000 talks across five days and five hotel venues. Historically it focused more on core cloud infrastructure and engineering, but has grown significantly in size, and is now a showcase for Amazons latests announcements and services, with generative AI, agents and managed AI services being a clear focus in recent years.
