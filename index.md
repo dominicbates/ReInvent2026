@@ -1,6 +1,6 @@
 ---
 layout: home
-title: “AWS re:Invent Blog"
+title: AWS re:Invent Blog
 ---
 
 This page summarises some of my experiences and learnings at AWS re:Invent 2026. I saw some very interesting talks and conversed with a range of individuals. I thought I would try in this page to extract and summarise some the main take home learnings for ourselves as researchers, engineers and/or leaders.
