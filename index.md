@@ -5,7 +5,11 @@ title: AWS re:Invent Blog
 
 This page summarises some of my experiences and learnings at AWS re:Invent 2026. Throughout the week, I saw some very interesting talks and chatted with a wide range of different people — I thought I would try in this page to summarise what I think are some the main insights and learnings we can take home as researchers, engineers and/or leaders. I have also added detailed summaries of all the talks I went to for anyone looking for more detail on these.
 
-**Page Contents:** [Introduction (What is re:Invent?)](#what-is-aws-reinvent) · [Conference Themes](#conference-themes) · [Learnings](#learnings) · [Talks Index](#talks-index)
+## Key Takeaways
+
+<!-- TODO: Add 3-5 TL;DR takeaways for a busy reader, optionally tagged by audience (individuals / teams / leadership). -->
+
+**Page Contents:** [Key Takeaways](#key-takeaways) · [Introduction (What is re:Invent?)](#what-is-aws-reinvent) · [Conference Themes](#conference-themes) · [What This Means For Us](#what-this-means-for-us) · [Talks Index](#talks-index)
 
 ## Introduction *(What is re:Invent?)*
 
@@ -22,9 +26,9 @@ In general re:Invent was a lot of fun, and has been a great opportunity to inter
 
 
 
-## Conference Themes *(and some Analysis...)*
+## Conference Themes
 
-The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but also around how teams are utilising agentic coding methods and how businesses have adapted. Hopefully many of these learnings will have relevance to a range of individuals (not just people in my role).
+<!-- TODO: Keep this section observational only. Move any recommendations or "my view" into "What This Means For Us". -->
 
 Out of interest, before attending the conference, I thought it would be interesting to see what topics were most in 2026, and which topics have been increasing in importance. To do this I scraped all 2k talk abstracts for the past 3 years (data from 2023 and before data is sadly deleted from the internet), and analysed the frequency of a number of words. I also explored some topic modelling and other things, but won’t bore you with that here, and just show some of the trends which I definitely also felt in the conference.
 
@@ -32,13 +36,14 @@ Out of interest, before attending the conference, I thought it would be interest
 
 <figure class="word-trend-grid">
   <img src="images/words/agents.png" alt="Frequency of the word 'agents' in AWS re:Invent abstracts, 2024-2026">
-  <img src="images/words/agentic.png" alt="Frequency of the word 'agentic' in AWS re:Invent abstracts, 2024-2026">
   <img src="images/words/agentcore.png" alt="Frequency of the word 'agentcore' in AWS re:Invent abstracts, 2024-2026">
   <img src="images/words/cloud.png" alt="Frequency of the word 'cloud' in AWS re:Invent abstracts, 2024-2026">
-  <img src="images/words/migrating.png" alt="Frequency of the word 'migrating' in AWS re:Invent abstracts, 2024-2026">
-  <img src="images/words/security.png" alt="Frequency of the word 'security' in AWS re:Invent abstracts, 2024-2026">
-  <figcaption>Usage of words within AWS re:Invent abstracts 2024-2026. There are some clear trends in popularity which I think track the conference sentiment.</figcaption>
+  <figcaption>Usage of the words "agents", "agentcore" and "cloud" within AWS re:Invent abstracts 2024-2026. Agent-related terms rise sharply while mentions of the cloud fall, reflecting the shift in focus from infrastructure towards agents.</figcaption>
 </figure>
+
+The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but also around how teams are utilising agentic coding methods and how businesses have adapted. Hopefully many of these learnings will have relevance to a range of individuals (not just people in my role).
+
+
 
 - Agentic coding, agents and software factories
 - Services announcements and marketing (AKA please spin up some costs for us)
@@ -64,7 +69,9 @@ Another theme I saw pup up was arounduantum computing.
 
 
 
-## Learnings
+## What This Means For Us
+
+<!-- TODO: Reorganise these learnings by audience (individuals / teams and leads / strategy), referencing the themes above rather than repeating them. -->
 
 ### Learnings: Agentic Coding (A Pragmatic View)
 
@@ -96,7 +103,10 @@ I think as a data scientist, AI researcher or ML engineers, there are perhaps so
 - 
 
 
+
 ## Talks Index
+
+<!-- TODO: Consider converting this into a table: Day · Talk · Theme · Why it matters · Link. -->
 
 This is not an exhaustive list of all the talks (there were also keynotes and other discussions), but I have included summaries of the ones I found most interesting and where there are potential learnings.
 
