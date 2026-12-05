@@ -28,17 +28,16 @@ In general re:Invent was a lot of fun, and has been a great opportunity to inter
 
 ## Conference Themes
 
+The big theme of the conference was obviously agentic AI and coding. In fact I’d be surprised if any of the talks *didn’t* mention this, at least in passing. Since I’m a data scientist, I did some analysis of historical talks to see how this compared to previous years — I won’t who all plots and topic modelling I explored etc., but have pasted a few plots below which capture some of the main elements here. In summary it seems AWS is less focused on getting people to the cloud (since they are hopefully already bought in), and is more focused on convincing customer to actually start utilising these tools in anger.
+
 <!-- TODO: Keep this section observational only. Move any recommendations or "my view" into "What This Means For Us". -->
-
-Out of interest, before attending the conference, I thought it would be interesting to see what topics were most in 2026, and which topics have been increasing in importance. To do this I scraped all 2k talk abstracts for the past 3 years (data from 2023 and before data is sadly deleted from the internet), and analysed the frequency of a number of words. I also explored some topic modelling and other things, but won’t bore you with that here, and just show some of the trends which I definitely also felt in the conference.
-
 
 
 <figure class="word-trend-grid">
   <img src="images/words/agents.png" alt="Frequency of the word 'agents' in AWS re:Invent abstracts, 2024-2026">
   <img src="images/words/agentcore.png" alt="Frequency of the word 'agentcore' in AWS re:Invent abstracts, 2024-2026">
   <img src="images/words/cloud.png" alt="Frequency of the word 'cloud' in AWS re:Invent abstracts, 2024-2026">
-  <figcaption>Usage of the words "agents", "agentcore" and "cloud" within AWS re:Invent abstracts 2024-2026. Agent-related terms rise sharply while mentions of the cloud fall, reflecting the shift in focus from infrastructure towards agents.</figcaption>
+  <figcaption>Usage of the words "agents", "agentcore" and "cloud" within AWS re:Invent abstracts over 2024-2026 (earlier years abstracts not evailable). Agent-related terms rise sharply while mentions of the cloud fall, which I would propose captures the shift in focus from infrastructure and getting customers to the cloud and towards utilising these agentic and AI-based services.</figcaption>
 </figure>
 
 The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but also around how teams are utilising agentic coding methods and how businesses have adapted. Hopefully many of these learnings will have relevance to a range of individuals (not just people in my role).
@@ -75,42 +74,38 @@ Another theme I saw pup up was arounduantum computing.
 
 
 
-## What This Means For Us
+## Learnings
 
 <!-- TODO: Refine the four sections below, and avoid repeating the observations already made in Conference Themes. -->
+
+These are my suggested learnings, based on the talks I attended, and the conversations I had throughout the week. I’m sure other attendees might have other useful learnings.
 
 <p class="learnings-nav"><strong>Jump to:</strong> <a href="#for-data-scientists-and-ml-engineers">Data scientists and ML engineers</a> · <a href="#for-engineering-and-engineering-strategy">Engineering and engineering strategy</a> · <a href="#future-outlook">Future outlook</a> · <a href="#interesting-ideas-for-research">Interesting ideas for research</a></p>
 
 <div class="learnings" markdown="1">
 
 ### For data scientists and ML engineers
+As a data scientist and researcher, there are a few things I would propose we take forward, or make sure we spend time focusing on in future projects.
+- **Good quality data science, exploration and evaluation**: We saw in multiple talks some great examples of good quality scientific methodology. For example, making sure you **start simple**, building understanding before jumping in to maximum complexity, exploring components via a **thoughtful and scientific** approach (building understanding and trust each part of the approach), **evaluating methods properly** and with careful consideration of the real use-cases (not just picking some go-to metrics and optimising). I believe this are the kind of things which differentiate useful data science output that ends up adding value in production, to poorly-performing PoCs which are difficult to fold in and end up on the shelf.
+- **A small amount of profiling can save a lot of time**: A small amount of time spent optimisation (e.g. analysing GPU usage, latency, memory) for large training runs or pipelines can save time in the long run (e.g. faster training, easier scaling, smaller compute costs), although this should be balanced with making sure we are still spending most of the time thinking about solving the *real* problem (not pure engineering and architecture).
+- **Agents for data science and ML**: We *should* be utilising AI and Agent tools for projects to improve out efficiency and deliver more customer value, however we need to be careful about making sure the human is still in the loop and we do not end up producing worse output as a result (see below).
 
-- **Good quality data science, exploration and evaluation**: {start simple, careful scientific exploration, relate back to use cases, evaluations matching real world use-cases - saw some great examples of this and I believe this is the difference between good data science and PoCs which go nowhere}
-- **A small amount of profiling can save a lot of time**: A small amount of time spent optimisation for foundational models and large training runs can save lots of time and money (but also not too much since this can distract from the real problem - more for me personally), also thinking about capacity and demand for large problems
-- **Foundational models for new domains**: Foundational models could be interesting to think about for other problems or customer datasets...
-- **Be sceptical of LLM-derived criteria**: model users and traits jointly, add uncertainty. — [human-preference.md](human-preference.md) and also the green light one ([neurosymbolic-ai.md](neurosymbolic-ai.md))
-- Agent tools and common store very useful. Should be using agents for [...]
+### For engineering and engineering strategy *(I.e. Agentic coding strategy)*
 
-### For engineering and engineering strategy
-
-**My view**:
-
-The speakers I most engaged with and respected presented a pragmatic view, understanding that complex customer requirements, strategic requirements, and a need for understanding (e.g. how does the code work, what assumptions are we making, can I explain this to a customer) point towards an agentic setup where a human is the “driver”, utilising agents to perform tasks and generate code as a partner, where the human can provide customer understanding, question assumptions, and retain knowledge and insight developed to present to and discuss with customers.
-
+The speakers I most engaged with and respected presented a pragmatic view, understanding that complex customer requirements, strategic requirements, and a need for understanding (e.g. how does the code work? what assumptions are we making? can I explain this to a customer?) point towards an agentic setup where a human is the “driver”, utilising agents to perform tasks and generate code as a partner, where the human can provide customer understanding, question assumptions, and retain knowledge and insight developed to present to and discuss with customers. I think a few learnings which were also supported by many speakers include:
 - **Roll out slowly with champions**: Start with 1 or 2 teams or individuals who can make mistakes and establish practices, demonstrate value, and share the learnings to those throughout the company and in other teams. Use a champion/pilot model (1-9-90) to drive adoption. — [agentic-coding.md](agentic-coding.md)
 - **Increase automation gradually**: Do not fully automate all elements of the engineering pipeline from the beginning, but rather gradually automate elements and learn what works and what doesn’t, and what balance of automation vs human decision works best.
 - **Take time establishing the framework**: The agent setup and workflow is much more important than the specific models or harness used. E.g What context do we need to provide to the agents? What skills and tools do the agents need have access to to perform their task? How do we ensure this fits into our teams ways of working?
 - **Build shared standards and a central capabilities repo; avoid fragmentation**: Build centralised repos for useful skills, tools, context and workflows within teams or projects. Requirements will not be the same across all teams, however building centralised hubs for agents can be extremely useful. (MCP, skills marketplace). — [agentic-coding.md](agentic-coding.md), [mastering-agentic-development.md](mastering-agentic-development.md)
-- **Right-size models and use deterministic tools where possible**: compare with evals. — [agentic-coding.md](agentic-coding.md)
 - **Agent security matters, but don’t believe all the hype**: Agent security AWS green light important etc. but don’t believe all the hype and we will have to figure this out and build up agent security practices as we go
+- **Don’t over-cut engineering/junior roles**: Pairing AI-native juniors (e.g. recent graduates who have had access to these models for most of their university career or training) with experienced engineers (who *might* be less well adopted) can add value as each can learn from one other. — [agentic-coding.md](agentic-coding.md)
 
 <!-- TODO: Add company-level decisions: build vs buy, cost controls, where human-in-the-loop is mandatory. -->
 
-I think AWS sometimes misunderstand engineering in industry (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no sensitive use-cases). For software engineering in more complex environments, and for data scientists and researchers, retaining deep knowledge of the code, being able to explain what it is doing, and being able to validate any assumptions made is extremely important. For this reason I think the correct solution for us is slightly different. It is also worth remembering AWS also have a vested interest in complex multi-agent software factories, as this is this best way for them to spin up costs and ensure customers lose track of spend!
+Side note: I think AWS engineers sometimes misunderstand engineering in industry (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no sensitive use-cases). For software engineering in more complex environments, and for data scientists and researchers, retaining deep knowledge of the code, being able to explain what it is doing, and being able to validate any assumptions made is extremely important. For this reason I think the correct solution for us is slightly different. It is also worth remembering AWS also have a vested interest in complex multi-agent software factories, as this is this best way for them to spin up costs and ensure customers lose track of spend!
 
-- **Don’t over-cut engineering/junior roles**: pair AI-native juniors with experienced engineers. — [agentic-coding.md](agentic-coding.md)
 
-### Future outlook
+### Strategy & Future outlook
 
 <!-- TODO: Pull any other “interesting but not really my job / not something I plan to do” notes out of the individual talk pages. -->
 
@@ -122,7 +117,7 @@ I think AWS sometimes misunderstand engineering in industry (e.g. they typically
 *Interesting directions only—not recommendations for us to act on.*
 
 <!-- TODO: Add any other ideas from the talk pages that are interesting but not things we plan to pursue. -->
-
+- **Be sceptical of LLM-derived criteria**: model users and traits jointly, add uncertainty. — [human-preference.md](human-preference.md) and also the green light one ([neurosymbolic-ai.md](neurosymbolic-ai.md))
 - **Formal verification as a complement to LLMs** — using solvers (Lean, Z3, etc.) to check LLM-generated logic, beyond just agent security. — [neurosymbolic-ai.md](neurosymbolic-ai.md)
 - **Joint user and trait preference modelling** — modelling users and traits together, with Bayesian uncertainty for low-data ratings. — [human-preference.md](human-preference.md)
 - **World models for fleet/robotics data** — trajectory-conditioned lidar models, Genie-style recipes, and evaluation beyond validation loss. — [world-models-robots.md](world-models-robots.md)
