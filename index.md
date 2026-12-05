@@ -9,7 +9,7 @@ This page summarises some of my experiences and learnings at AWS re:Invent 2026.
 
 ## Introduction (What is re:Invent?)
 
-re:Invent is AWS's annual conference, with roughly 60,000 people descending on Vegas for more than 2,000 talks across five days and five hotel venues. Historically it focused more on core cloud infrastructure and engineering, but has grown significantly in size, and is now a showcase for Amazons latests announcements and services, with generative AI, agents and managed AI services being a clear focus in recent years.
+re:Invent is AWS's annual conference (Nov 30<sup>th</sup> - Dec 4<sup>th</sup>), with roughly 60,000 people descending on Vegas for >2,000 talks across five days and five hotels. Historically it focused more on core cloud infrastructure and engineering, but has grown significantly in size, and is now a showcase for Amazons latests announcements and services, with generative AI, agents and managed AI services being a clear focus in recent years.
 
 <figure class="home-logo-pair">
   <img src="images/image1.jpeg" alt="AWS logo">
