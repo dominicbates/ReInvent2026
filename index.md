@@ -77,43 +77,41 @@ Another theme I saw pup up was arounduantum computing.
 
 ## What This Means For Us
 
-<!-- TODO: Summarise the role-specific takeaways below, and avoid repeating the observations already made in Conference Themes. -->
+<!-- TODO: Refine the three sections below, and avoid repeating the observations already made in Conference Themes. -->
 
-### For Individuals (Engineers, Data Scientists and Researchers)
+### For data scientists and ML engineers
 
-<!-- TODO: Add a couple of concrete personal actions, e.g. using agents as a reviewer/partner, keeping a personal skills repo, and validating agent output. -->
+- **Good quality data science, exploration and evaluation**: {start simple, careful scientific exploration, relate back to use cases, evaluations matching real world use-cases - saw some great examples of this and I believe this is the difference between good data science and PoCs which go nowhere}
+- **A small amount of profiling can save a lot of time**: A small amount of time spent optimisation for foundational models and large training runs can save lots of time and money (but also not too much since this can distract from the real problem - more for me personally), also thinking about capacity and demand for large problems
+- **Foundational models for new domains**: Foundational models could be interesting to think about for other problems or customer datasets...
+- **Be sceptical of LLM-derived criteria**: model users and traits jointly, add uncertainty. — [human-preference.md](human-preference.md) and also the green light one ([neurosymbolic-ai.md](neurosymbolic-ai.md))
+- Agent tools and common store very useful. Should be using agents for [...]
+
+### For engineering and engineering strategy
 
 **My view**:
 
 The speakers I most engaged with and respected presented a pragmatic view, understanding that complex customer requirements, strategic requirements, and a need for understanding (e.g. how does the code work, what assumptions are we making, can I explain this to a customer) point towards an agentic setup where a human is the “driver”, utilising agents to perform tasks and generate code as a partner, where the human can provide customer understanding, question assumptions, and retain knowledge and insight developed to present to and discuss with customers.
 
-#### Data Science and ML Engineering
-
-I think as a data scientist, AI researcher or ML engineers, there are perhaps some things I would pull out from the talks:
-- High quality, pragmatic scientific approach creates quality output. I saw in multiple talks, great examples of skills I see often ignored e.g. [...]
-- Agent tools and common store very useful. Should be using agents for [...]
-- A small amount of time spent optimisation for foundational models and large training runs can save lots of time and money
-
-
-### For Teams and Engineering Leads
-
-<!-- TODO: Add team-level guidance such as pilot selection, success metrics, review/guardrails, and how to share what works. -->
-
-However, across all of these engineering leaders, some common themes around AI adoption appeared very regularly:
-- **Roll out slowly**: Start with 1 or 2 teams or individuals who can make mistakes and establish practices, demonstrate value, and share the learnings to those throughout the company and in other teams.
+- **Roll out slowly with champions**: Start with 1 or 2 teams or individuals who can make mistakes and establish practices, demonstrate value, and share the learnings to those throughout the company and in other teams. Use a champion/pilot model (1-9-90) to drive adoption. — [agentic-coding.md](agentic-coding.md)
 - **Increase automation gradually**: Do not fully automate all elements of the engineering pipeline from the beginning, but rather gradually automate elements and learn what works and what doesn’t, and what balance of automation vs human decision works best.
 - **Take time establishing the framework**: The agent setup and workflow is much more important than the specific models or harness used. E.g What context do we need to provide to the agents? What skills and tools do the agents need have access to to perform their task? How do we ensure this fits into our teams ways of working?
-- **Reusable skills and tooling**: Build centralised repos for useful skills, tools, context and workflows within teams or projects. Requirements will not be the same across all teams, however building centralised hubs for agents can be extremely useful.
+- **Build shared standards and a central capabilities repo; avoid fragmentation**: Build centralised repos for useful skills, tools, context and workflows within teams or projects. Requirements will not be the same across all teams, however building centralised hubs for agents can be extremely useful. (MCP, skills marketplace). — [agentic-coding.md](agentic-coding.md), [mastering-agentic-development.md](mastering-agentic-development.md)
+- **Right-size models and use deterministic tools where possible**: compare with evals. — [agentic-coding.md](agentic-coding.md)
+- **Agent security matters, but don’t believe all the hype**: Agent security AWS green light important etc. but don’t believe all the hype and we will have to figure this out and build up agent security practices as we go
 
-
-### For Strategy and Leadership
-
-<!-- TODO: Add company-level decisions: build vs buy, cost controls, where human-in-the-loop is mandatory, and quantum readiness. -->
+<!-- TODO: Add company-level decisions: build vs buy, cost controls, where human-in-the-loop is mandatory. -->
 
 I think AWS sometimes misunderstand engineering in industry (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no sensitive use-cases). For software engineering in more complex environments, and for data scientists and researchers, retaining deep knowledge of the code, being able to explain what it is doing, and being able to validate any assumptions made is extremely important. For this reason I think the correct solution for us is slightly different. It is also worth remembering AWS also have a vested interest in complex multi-agent software factories, as this is this best way for them to spin up costs and ensure customers lose track of spend!
 
-- Quantum: Should be thinking about this and how this will influence out specific industry, and getting ourselves “quantum-ready”
-- 
+- **Don’t over-cut engineering/junior roles**: pair AI-native juniors with experienced engineers. — [agentic-coding.md](agentic-coding.md)
+
+### Future outlook
+
+<!-- TODO: Pull any other “interesting but not really my job / not something I plan to do” notes out of the individual talk pages. -->
+
+- **Start post-quantum cryptography migration now**: Because attackers can record encrypted traffic now and decrypt it once capable hardware exists, organisations holding sensitive data should migrate to post-quantum cryptography now, and start thinking about how quantum will influence our specific industry and getting ourselves “quantum-ready”. — [quantum-error-correction.md](quantum-error-correction.md), [quantum-digital-twins.md](quantum-digital-twins.md)
+- **Track logical error rates and physical-qubit overhead, not just qubit counts**, when judging quantum roadmaps. — [quantum-error-correction.md](quantum-error-correction.md)
 
 
 
