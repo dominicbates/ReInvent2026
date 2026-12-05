@@ -77,9 +77,13 @@ Another theme I saw pup up was arounduantum computing.
 
 ## What This Means For Us
 
-<!-- TODO: Refine the three sections below, and avoid repeating the observations already made in Conference Themes. -->
+<!-- TODO: Refine the four sections below, and avoid repeating the observations already made in Conference Themes. -->
+
+These learnings are grouped by who they're most relevant to, so you can jump to the section that fits your role.
 
 ### For data scientists and ML engineers
+
+**Who this is for:** anyone building or evaluating models, running experiments, or working with data.
 
 - **Good quality data science, exploration and evaluation**: {start simple, careful scientific exploration, relate back to use cases, evaluations matching real world use-cases - saw some great examples of this and I believe this is the difference between good data science and PoCs which go nowhere}
 - **A small amount of profiling can save a lot of time**: A small amount of time spent optimisation for foundational models and large training runs can save lots of time and money (but also not too much since this can distract from the real problem - more for me personally), also thinking about capacity and demand for large problems
@@ -88,6 +92,8 @@ Another theme I saw pup up was arounduantum computing.
 - Agent tools and common store very useful. Should be using agents for [...]
 
 ### For engineering and engineering strategy
+
+**Who this is for:** software engineers, tech leads, engineering managers and anyone setting engineering strategy or adopting agents.
 
 **My view**:
 
@@ -108,10 +114,24 @@ I think AWS sometimes misunderstand engineering in industry (e.g. they typically
 
 ### Future outlook
 
+**Who this is for:** anyone thinking about longer-term planning, technology bets and risk, rather than immediate actions.
+
 <!-- TODO: Pull any other “interesting but not really my job / not something I plan to do” notes out of the individual talk pages. -->
 
 - **Start post-quantum cryptography migration now**: Because attackers can record encrypted traffic now and decrypt it once capable hardware exists, organisations holding sensitive data should migrate to post-quantum cryptography now, and start thinking about how quantum will influence our specific industry and getting ourselves “quantum-ready”. — [quantum-error-correction.md](quantum-error-correction.md), [quantum-digital-twins.md](quantum-digital-twins.md)
 - **Track logical error rates and physical-qubit overhead, not just qubit counts**, when judging quantum roadmaps. — [quantum-error-correction.md](quantum-error-correction.md)
+
+### Interesting ideas for research
+
+**Who this is for:** researchers looking for open questions. These are interesting directions, not recommendations for us to act on.
+
+<!-- TODO: Add any other ideas from the talk pages that are interesting but not things we plan to pursue. -->
+
+- **Formal verification as a complement to LLMs** — using solvers (Lean, Z3, etc.) to check LLM-generated logic, beyond just agent security. — [neurosymbolic-ai.md](neurosymbolic-ai.md)
+- **Joint user and trait preference modelling** — modelling users and traits together, with Bayesian uncertainty for low-data ratings. — [human-preference.md](human-preference.md)
+- **World models for fleet/robotics data** — trajectory-conditioned lidar models, Genie-style recipes, and evaluation beyond validation loss. — [world-models-robots.md](world-models-robots.md)
+- **Quantum digital twins and Monte Carlo compression** — simulating hardware on HPC, plus the open question of statistical/Bayesian noise models versus black-box ML. — [quantum-digital-twins.md](quantum-digital-twins.md)
+- **Hierarchical tokenisation for high-cardinality tabular data** — a transferable technique from the Mastercard LTM. — [large-transaction-model.md](large-transaction-model.md)
 
 
 
