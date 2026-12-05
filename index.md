@@ -56,6 +56,10 @@ Agentic coding was obviously the big focus of the whole conference, appearing in
 
 [LINK TO FIRST AGENTIC Q AND A PAGE] was an open discussion around agents within engineering teams, with two senior engineers and managers. There was a lot of interesting pragmatic discussion here, with some useful suggestions such as {SHORT SUMMARY OF KEY INSIGHTS}. I also attended the Kiro 
 
+Within speakers and attendees of the conference (and even within AWS engineers), I saw a dramatic spectrum of sentiment towards agentic coding, with some individuals  proposing that fully-automated software factories are the future (e.g. via Kiro Crew), with little human intervention, and some more pragmatic in their approach, suggesting we need a balance of agentic automation *along with* human guidance.
+
+<!-- TODO: Add links/summaries for the agentic talks (agentic-coding.md, mastering-agentic-development.md) and any other notable agent announcements. -->
+
 ### Quantum Computing
 
 Another theme I saw pup up was arounduantum computing.
@@ -64,6 +68,8 @@ Compared to 5-10 years ago (when I was) it seems industry is starting to think m
 
 ### ...
 
+<!-- TODO: Add the remaining themes here (e.g. data/ML engineering, cost/cloud), then remove this placeholder. -->
+
 Another theme I saw pup up was arounduantum computing.
 
 
@@ -71,25 +77,17 @@ Another theme I saw pup up was arounduantum computing.
 
 ## What This Means For Us
 
-<!-- TODO: Reorganise these learnings by audience (individuals / teams and leads / strategy), referencing the themes above rather than repeating them. -->
+<!-- TODO: Summarise the role-specific takeaways below, and avoid repeating the observations already made in Conference Themes. -->
 
-### Learnings: Agentic Coding (A Pragmatic View)
+### For Individuals (Engineers, Data Scientists and Researchers)
 
-Within speakers and attendees of the conference (and even within AWS engineers), I saw a dramatic spectrum of sentiment towards agentic coding, with some individuals  proposing that fully-automated software factories are the future (e.g. via Kiro Crew), with little human intervention, and some more pragmatic in their approach, suggesting we need a balance of agentic automation *along with* human guidance.
-
-However, across all of these engineering leaders, some common themes around AI adoption appeared very regularly:
-- **Roll out slowly**: Start with 1 or 2 teams or individuals who can make mistakes and establish practices, demonstrate value, and share the learnings to those throughout the company and in other teams.
-- **Increase automation gradually**: Do not fully automate all elements of the engineering pipeline from the beginning, but rather gradually automate elements and learn what works and what doesn’t, and what balance of automation vs human decision works best.
-- **Take time establishing the framework**: The agent setup and workflow is much more important than the specific models or harness used. E.g What context do we need to provide to the agents? What skills and tools do the agents need have access to to perform their task? How do we ensure this fits into our teams ways of working?
-- **Reusable skills and tooling**: Build centralised repos for useful skills, tools, context and workflows within teams or projects. Requirements will not be the same across all teams, however building centralised hubs for agents can be extremely useful.
+<!-- TODO: Add a couple of concrete personal actions, e.g. using agents as a reviewer/partner, keeping a personal skills repo, and validating agent output. -->
 
 **My view**:
 
 The speakers I most engaged with and respected presented a pragmatic view, understanding that complex customer requirements, strategic requirements, and a need for understanding (e.g. how does the code work, what assumptions are we making, can I explain this to a customer) point towards an agentic setup where a human is the “driver”, utilising agents to perform tasks and generate code as a partner, where the human can provide customer understanding, question assumptions, and retain knowledge and insight developed to present to and discuss with customers.
 
-I think AWS sometimes misunderstand engineering in industry (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no sensitive use-cases). For software engineering in more complex environments, and for data scientists and researchers, retaining deep knowledge of the code, being able to explain what it is doing, and being able to validate any assumptions made is extremely important. For this reason I think the correct solution for us is slightly different. It is also worth remembering AWS also have a vested interest in complex multi-agent software factories, as this is this best way for them to spin up costs and ensure customers lose track of spend!
-
-### Learnings: Data Science and ML Engineering
+#### Data Science and ML Engineering
 
 I think as a data scientist, AI researcher or ML engineers, there are perhaps some things I would pull out from the talks:
 - High quality, pragmatic scientific approach creates quality output. I saw in multiple talks, great examples of skills I see often ignored e.g. [...]
@@ -97,7 +95,22 @@ I think as a data scientist, AI researcher or ML engineers, there are perhaps so
 - A small amount of time spent optimisation for foundational models and large training runs can save lots of time and money
 
 
-### Learnings: Strategy and Future
+### For Teams and Engineering Leads
+
+<!-- TODO: Add team-level guidance such as pilot selection, success metrics, review/guardrails, and how to share what works. -->
+
+However, across all of these engineering leaders, some common themes around AI adoption appeared very regularly:
+- **Roll out slowly**: Start with 1 or 2 teams or individuals who can make mistakes and establish practices, demonstrate value, and share the learnings to those throughout the company and in other teams.
+- **Increase automation gradually**: Do not fully automate all elements of the engineering pipeline from the beginning, but rather gradually automate elements and learn what works and what doesn’t, and what balance of automation vs human decision works best.
+- **Take time establishing the framework**: The agent setup and workflow is much more important than the specific models or harness used. E.g What context do we need to provide to the agents? What skills and tools do the agents need have access to to perform their task? How do we ensure this fits into our teams ways of working?
+- **Reusable skills and tooling**: Build centralised repos for useful skills, tools, context and workflows within teams or projects. Requirements will not be the same across all teams, however building centralised hubs for agents can be extremely useful.
+
+
+### For Strategy and Leadership
+
+<!-- TODO: Add company-level decisions: build vs buy, cost controls, where human-in-the-loop is mandatory, and quantum readiness. -->
+
+I think AWS sometimes misunderstand engineering in industry (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no sensitive use-cases). For software engineering in more complex environments, and for data scientists and researchers, retaining deep knowledge of the code, being able to explain what it is doing, and being able to validate any assumptions made is extremely important. For this reason I think the correct solution for us is slightly different. It is also worth remembering AWS also have a vested interest in complex multi-agent software factories, as this is this best way for them to spin up costs and ensure customers lose track of spend!
 
 - Quantum: Should be thinking about this and how this will influence out specific industry, and getting ourselves “quantum-ready”
 - 
