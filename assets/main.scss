@@ -112,6 +112,37 @@ body {
   object-fit: cover;
 }
 
+/* Home page word-trend grid: 3x2 plots with caption */
+.word-trend-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 60rem;
+  margin: 1.75rem auto;
+}
+
+.word-trend-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid $grey-color-light;
+}
+
+.word-trend-grid figcaption {
+  grid-column: 1 / -1;
+  margin-top: 0.5rem;
+  color: $grey-color;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@include media-query($on-palm) {
+  .word-trend-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Talk images */
 .talk-image {
   max-width: 40rem;

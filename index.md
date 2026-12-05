@@ -3,30 +3,42 @@ layout: home
 title: AWS re:Invent Blog
 ---
 
-This page summarises some of my experiences and learnings at AWS re:Invent 2026. I saw some very interesting talks and conversed with a range of individuals. I thought I would try in this page to extract and summarise some the main take home learnings for ourselves as researchers, engineers and/or leaders.
+This page summarises some of my experiences and learnings at AWS re:Invent 2026. Throughout the week, I saw some very interesting talks and chatted with a wide range of different people — I thought I would try in this page to summarise what I think are some the main insights and learnings we can take home as researchers, engineers and/or leaders. I have also added detailed summaries of all the talks I went to for anyone looking for more detail on these.
 
-**Contents:** [Introduction (What is re:Invent?)](#what-is-aws-reinvent) · [Conference Themes](#conference-themes) · [Learnings](#learnings) · [Talks Index](#talks-index)
+**Page Contents:** [Introduction (What is re:Invent?)](#what-is-aws-reinvent) · [Conference Themes](#conference-themes) · [Learnings](#learnings) · [Talks Index](#talks-index)
 
-## Introduction (What is re:Invent?)
+## Introduction *(What is re:Invent?)*
 
-re:Invent is AWS's annual conference (Nov 30<sup>th</sup> - Dec 4<sup>th</sup>), with roughly 60,000 people descending on Vegas for >2,000 talks across five days and five hotels. Historically it focused more on core cloud infrastructure and engineering, but has grown significantly in size, and is now a showcase for Amazons latests announcements and services, with generative AI, agents and managed AI services being a clear focus in recent years.
+re:Invent is AWS's annual conference (Nov 30th - Dec 4th), with roughly 60,000 people descending on Vegas for ~2,000 talks across five days. Historically it skewed towards core cloud infrastructure and engineering, but has grown significantly in size, and is now a showcase for Amazons latests announcements and services, with generative AI, agents and managed AI services obviously a big focus over recent years.
 
 <figure class="home-logo-pair">
   <img src="images/image1.jpeg" alt="AWS logo">
   <img src="images/image2.jpeg" alt="AWS re:Invent 2026">
 </figure>
 
-Attendees are a mixture of software engineers, ML/AI engineers and leaders within data-centric and engineering teams. There were a *small* number of fellow data scientists and academic researchers, however the focus is definitely more engineering. I also saw people from a wide range of industries (public sector, finance, healthcare, startups and large consumer brands) and from a variety of regions (lots from the US, as expected, but also large numbers of people from India, Japan and the UK, amongst many other European countries and the Americas).
+Attendees appeared to be a mixture of software engineers, ML/AI engineers and business leaders of AI or engineering-focused teams. There were a small number of fellow data scientists and academic researchers, however the focus is definitely more engineers. It’s also worth noting there were attendees from a wide range of industries (public sector, finance, healthcare, startups and large consumer brands) and from a variety of regions (lots from the US, as expected, but also large numbers of people from India, Japan, the UK, other European countries and the Americas).
 
-In general re:Invent has been a lot of fun, and has been a great way to interact with people across vastly different industries, understand the sentiment of others in the field, and gain an understand of what AI companies and researchers are focusing on in 2026/27.
-
-## Conference Themes
-
-The talks I chose to attend were naturally aligned to my interests as a data scientist / researcher, but also I was interested in learning more about how others are utilising agentic coding agents and how businesses have adapted. I think there are a lot of more general learnings that might be relevant to a range of individuals. Below I’ve summarise some of the most interesting talks, but feel free to read my full detailed summaries and learnings for each talk.
+In general re:Invent was a lot of fun, and has been a great opportunity to interact with people and absorb knowledge across vastly different industries, along with understanding the sentiment of others in the field and what AI companies and researchers are focusing on in 2026/27.
 
 
 
-{ANALYSIS OF KEYWORDS}
+## Conference Themes *(and some Analysis...)*
+
+The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but also around how teams are utilising agentic coding methods and how businesses have adapted. Hopefully many of these learnings will have relevance to a range of individuals (not just people in my role).
+
+Out of interest, before attending the conference, I thought it would be interesting to see what topics were most in 2026, and which topics have been increasing in importance. To do this I scraped all 2k talk abstracts for the past 3 years (data from 2023 and before data is sadly deleted from the internet), and analysed the frequency of a number of words. I also explored some topic modelling and other things, but won’t bore you with that here, and just show some of the trends which I definitely also felt in the conference.
+
+
+
+<figure class="word-trend-grid">
+  <img src="images/words/agents.png" alt="Frequency of the word 'agents' in AWS re:Invent abstracts, 2024-2026">
+  <img src="images/words/agentic.png" alt="Frequency of the word 'agentic' in AWS re:Invent abstracts, 2024-2026">
+  <img src="images/words/agentcore.png" alt="Frequency of the word 'agentcore' in AWS re:Invent abstracts, 2024-2026">
+  <img src="images/words/cloud.png" alt="Frequency of the word 'cloud' in AWS re:Invent abstracts, 2024-2026">
+  <img src="images/words/migrating.png" alt="Frequency of the word 'migrating' in AWS re:Invent abstracts, 2024-2026">
+  <img src="images/words/security.png" alt="Frequency of the word 'security' in AWS re:Invent abstracts, 2024-2026">
+  <figcaption>Usage of words within AWS re:Invent abstracts 2024-2026. There are some clear trends in popularity which I think track the conference sentiment.</figcaption>
+</figure>
 
 - Agentic coding, agents and software factories
 - Services announcements and marketing (AKA please spin up some costs for us)
