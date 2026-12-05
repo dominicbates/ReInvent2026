@@ -133,6 +133,27 @@ body {
   text-align: center;
 }
 
+/* Side-by-side talk images */
+.talk-image-pair {
+  display: flex;
+  gap: 1rem;
+  max-width: 48rem;
+  margin: 1.75rem auto;
+  align-items: flex-start;
+}
+
+.talk-image-pair .talk-image {
+  flex: 1;
+  margin: 0;
+  max-width: none;
+}
+
+@include media-query($on-palm) {
+  .talk-image-pair {
+    flex-direction: column;
+  }
+}
+
 /* Section titles: Intro, Talk Summary, Suggested Learnings (Dom) */
 .page-content .post-content h2,
 .page-content .home h2 {

@@ -109,3 +109,5 @@ This is not an exhaustive list of all the talks (there were also keynotes and ot
 - [Building better quantum computers with digital twins](quantum-digital-twins.md)
 
 #### Day 5
+
+- [How neurosymbolic AI formalizes natural language into verifiable logic](neurosymbolic-ai.md)
