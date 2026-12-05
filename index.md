@@ -51,13 +51,24 @@ The talks I chose to attend were naturally biased towards my interests as a data
 
 ### Agents & Agentic Engineering
 
-Agentic coding was obviously the big focus of the whole conference, appearing in some form within pretty much all the talks, AWS product announcements, and pretty much every company was advertising some kind of agent-aligned service. I tried to avoid the marketing hype, but went to a few talks discussing how we can adopt AI.
+One talk I accendentally went to (which I wasn’t allowed into another one) involved and open discussion and Q&A between two experiences engineering leaders.[LINK TO FIRST AGENTIC Q AND A PAGE]. There was a lot of interesting pragmatic discussion here about how they have moved classical software engineering teams towards agentic coding, 
 
-[LINK TO FIRST AGENTIC Q AND A PAGE] was an open discussion around agents within engineering teams, with two senior engineers and managers. There was a lot of interesting pragmatic discussion here, with some useful suggestions such as {SHORT SUMMARY OF KEY INSIGHTS}. I also attended the Kiro 
+I also attended the Kiro ...
 
 Within speakers and attendees of the conference (and even within AWS engineers), I saw a dramatic spectrum of sentiment towards agentic coding, with some individuals  proposing that fully-automated software factories are the future (e.g. via Kiro Crew), with little human intervention, and some more pragmatic in their approach, suggesting we need a balance of agentic automation *along with* human guidance.
 
 <!-- TODO: Add links/summaries for the agentic talks (agentic-coding.md, mastering-agentic-development.md) and any other notable agent announcements. -->
+
+
+### Bespoke AI for Customer Problems 
+
+I also naturally was very interested in talks where customers had applied novel or bespoke elements of AI, statistics, maths and ML to solve complex real-world problems and (although this sits probably slightly outside of re:Invent’s focus) I saw a few very interesting talks in this area.
+
+
+[foundational transaction model] (similar to a few customer problems...)
+[robot thing] (world models, which are clearly important) (demonstrated how even with a fairly short project and quality researchers you can get to a high quality working world model)
+[AWS preference modellking]
+[AWS greenlight]
 
 ### Quantum Computing
 
@@ -65,12 +76,8 @@ Another theme I saw pup up was arounduantum computing.
 
 Compared to 5-10 years ago (when I was) it seems industry is starting to think more proactively around this becoming a reality
 
-### ...
 
 <!-- TODO: Add the remaining themes here (e.g. data/ML engineering, cost/cloud), then remove this placeholder. -->
-
-Another theme I saw pup up was arounduantum computing.
-
 
 
 
@@ -105,11 +112,12 @@ The speakers I most engaged with and respected presented a pragmatic view, under
 Side note: I think AWS engineers sometimes misunderstand engineering in industry (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no sensitive use-cases). For software engineering in more complex environments, and for data scientists and researchers, retaining deep knowledge of the code, being able to explain what it is doing, and being able to validate any assumptions made is extremely important. For this reason I think the correct solution for us is slightly different. It is also worth remembering AWS also have a vested interest in complex multi-agent software factories, as this is this best way for them to spin up costs and ensure customers lose track of spend!
 
 
-### Strategy & Future outlook
+### Future Outlook & Strategy
 
 <!-- TODO: Pull any other “interesting but not really my job / not something I plan to do” notes out of the individual talk pages. -->
 
 - **Start post-quantum cryptography migration now**: Because attackers can record encrypted traffic now and decrypt it once capable hardware exists, organisations holding sensitive data should migrate to post-quantum cryptography now, and start thinking about how quantum will influence our specific industry and getting ourselves “quantum-ready”. — [quantum-error-correction.md](quantum-error-correction.md), [quantum-digital-twins.md](quantum-digital-twins.md)
+- **Physical AI and world models**: These will likely become very important within the next decade. In fact whilst visiting San Francisco and Las Vegas I took multiple self driving card journeys (Waymo), which apply many similar methods. These were extremely impressive (minus a couple of slightly dodgy decisions and wrong turns). But I think we will clearly see these kinds of applications move from PoC to real-world use very soon. Can we think of any areas where physical and AI and world models might be useful in out industry?
 - **Track logical error rates and physical-qubit overhead, not just qubit counts**, when judging quantum roadmaps. — [quantum-error-correction.md](quantum-error-correction.md)
 
 ### Interesting ideas for research
