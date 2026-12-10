@@ -28,10 +28,7 @@ In general re:Invent was a lot of fun, and has been a great opportunity to inter
 
 ## Conference Themes
 
-The big theme of the conference was obviously agentic AI and coding. In fact I’d be surprised if any of the talks *didn’t* mention this, at least in passing. Since I’m a data scientist, I did some analysis of historical talks to see how this compared to previous years — I won’t who all plots and topic modelling I explored etc., but have pasted a few plots below which capture some of the main elements here. In summary it seems AWS is less focused on getting people to the cloud (since they are hopefully already bought in), and is more focused on convincing customer to actually start utilising these tools in anger.
-
-<!-- TODO: Keep this section observational only. Move any recommendations or "my view" into "What This Means For Us". -->
-
+The big theme of the conference was obviously agentic AI and coding. In fact I’d be surprised if any of the talks *didn’t* mention this, at least in passing. I did some analysis of historical talks to see how different keywords and topics compared to previous years — I won’t post all plots and analysis I explored, but have pasted a few simple plots below which capture some of the main themes. In summary it seems AWS is currently less focused on getting people *to* the cloud (since attendees are now hopefully already bought transitioned), and is more focused on convincing customer to actually start utilising these tools and services in anger.
 
 <figure class="word-trend-grid">
   <img src="images/words/agents.png" alt="Frequency of the word 'agents' in AWS re:Invent abstracts, 2024-2026">
@@ -40,45 +37,40 @@ The big theme of the conference was obviously agentic AI and coding. In fact I�
   <figcaption>Usage of the words "agents", "agentcore" and "cloud" within AWS re:Invent abstracts over 2024-2026 (earlier years abstracts not evailable). Agent-related terms rise sharply while mentions of the cloud fall, which I would propose captures the shift in focus from infrastructure and getting customers to the cloud and towards utilising these agentic and AI-based services.</figcaption>
 </figure>
 
-The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but also around how teams are utilising agentic coding methods and how businesses have adapted. Hopefully many of these learnings will have relevance to a range of individuals (not just people in my role).
+The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but I also made sure I attended talks to get an understanding of how teams are utilising agentic coding methods and how businesses have adapted to this way of working. Hopefully many of these learnings will have relevance to a range of individuals (not just data scientists).
 
+Below, I have broken down the talks I attended into a few main categories:
+- Agents & Agentic Engineering
+- Bespoke AI for Customer Problems (i.e. data science and research)
+- Quantum Computing
 
-
-- Agentic coding, agents and software factories
-- Services announcements and marketing (AKA please spin up some costs for us)
-- Quantum
-
+I have focused just on the talks themselves, and the learnings are presented later, in section [ADD LINK]
 
 ### Agents & Agentic Engineering
 
-One talk I accendentally went to (which I wasn’t allowed into another one) involved and open discussion and Q&A between two experiences engineering leaders.[LINK TO FIRST AGENTIC Q AND A PAGE]. There was a lot of interesting pragmatic discussion here about how they have moved classical software engineering teams towards agentic coding, 
+I made an effort to try and capture the sentiment of the industry around agentic coding along with any learnings from teams who had been through this process. This first talk [[ADD LINK TO DISCUSSION TALK] I went to on this topic was great — it involved an open discussion and Q&A between two experiences engineering leaders. There was a lot of interesting pragmatic discussion here about how they have moved classical software engineering teams towards agentic coding, and how they had to change their team shape and build up common sets of tools. I enjoyed this talk, since speakers were very pragmatic, less hype-driven, and clearly had experience of real project teams working in complex customer environments.
 
-I also attended the Kiro ...
+I also attended a second talk [ADD LINK] around this topic, which turned out to be more of an *AWS Kiro Crew* demonstration, although they noted that learnings should apply to other agentic frameworks. This talk was much more pushing people to adopt software-factory-style practices, where agents are not just completing tickets, but also reviewing PRs, deciding what features need to be implemented, and planning out sprints (effectively automating the whole process). There were some good learnings from this, however I’m not sure this is a great fit for our industry.
 
-Within speakers and attendees of the conference (and even within AWS engineers), I saw a dramatic spectrum of sentiment towards agentic coding, with some individuals  proposing that fully-automated software factories are the future (e.g. via Kiro Crew), with little human intervention, and some more pragmatic in their approach, suggesting we need a balance of agentic automation *along with* human guidance.
-
-<!-- TODO: Add links/summaries for the agentic talks (agentic-coding.md, mastering-agentic-development.md) and any other notable agent announcements. -->
-
+I spoke to a large number of other people around the conference (we had to queue up for 1h for all talks so there was plenty of time to chat), where I saw a wide spectrum of adoption, with some companies having fully embraced agentic coding, and some still at the beginning of this process (normally in more closely regulated industries).
 
 ### Bespoke AI for Customer Problems 
 
-I also naturally was very interested in talks where customers had applied novel or bespoke elements of AI, statistics, maths and ML to solve complex real-world problems and (although this sits probably slightly outside of re:Invent’s focus) I saw a few very interesting talks in this area.
+I naturally was very interested in talks where customers had applied novel or bespoke elements of AI, statistics, maths and ML to solve complex real-world problems. This sits probably slightly outside of re:Invent’s focus as a mostly engineering-focused event, but there were a few very interesting talks in this area, many from internal AWS researchers collaborating with academic researchers and industries.
 
+Mastercard presented a very interesting summary [ADD LINK] of how they had build a bespoke foundational model to understand account transactions and learn abstract representations of payments (e.g. coffee chop purchase, gym payment, airline ticket…) which could be used downstream for predicting fraudulent transactions, accounts categories, and understanding activity of individuals (e.g. is this person likely going on holiday, based on their transactions?). A good demonstration of where “foundational” models can add value and help centralise industry models.
 
-[foundational transaction model] (similar to a few customer problems...)
-[robot thing] (world models, which are clearly important) (demonstrated how even with a fairly short project and quality researchers you can get to a high quality working world model)
-[AWS preference modellking]
-[AWS greenlight]
+There was also a talk from Diligent Robotics who build (“Moxi”)[https://www.diligentrobots.com/moxi] — an autonomous robot which can open doors and deliver hospital equipment and supplies throughout the hospital. They described a 10 week research project building "word models” ([ADD SUPER SHORT DESCRIPTION OF WHAT THESE ARE]), talking through their modelling steps, optimisation, troubleshooting and lessons learned. This talk, along with the Mastercard presentation were great examples of how a pragmatic scientific approach to data science and modelling help build models which add value in production (and don’t just sit on the shelf).
+
+AWS presented a couple of more research-focused talks from their internal researchers. For example a discussion of how they have applied preference modelling to their LLM output [INSERT SHORT SUMMARY OF THIS TALK IN MY WRITING STYLE ALSO LINK TO TALK]. I also went to a different talk around how they have used "neurosymbolic AI” as part of AWS green light [INSERT SHORT SUMMARY OF THIS TALK IN MY WRITING STYLE ALSO LINK TO TALK]. This was interesting, however I think there are still some potential concerns and would think of AWS green light as something to catch *most instances* of agents misbehaving, but not a full-proof solution.
 
 ### Quantum Computing
 
-Another theme I saw pup up was arounduantum computing.
+Another theme I saw across a few talks was quantum computing. This was definitely a small minority of all talks (perhaps ~10 out of 2000), however feels like it will become increasingly important topic over the next 5 years. I went to two talks on this topic which were from the same research team. The first [LINK TO THIS TALK] drew a parallel between classical and quantum computing, outlining classic error correction (e.g. how do we understand if bits have been flipped within computers or communications?), and how we can apply related (slightly more complex) methods to the quantum world to correct for errors in quantum computers, for which are a big blocker at the moment.
 
-Compared to 5-10 years ago (when I was) it seems industry is starting to think more proactively around this becoming a reality
+The second talk [LINK TO TALK] covered some of the same topics, but then went on to explain how building "digital twins” of these computers and applying [??? ADD COUPLE OF WORDS HERE] can help us understand the distribution of errors and help [??? ADD COUPLE OF WORDS HERE]. Another good demonstration of how researchers are slowly working through some of the software and mathematical bottlenecks (alongside the people who are solving the hardware challenges).
 
-
-<!-- TODO: Add the remaining themes here (e.g. data/ML engineering, cost/cloud), then remove this placeholder. -->
-
+Quantum secure encryption was another relevant topic (although I wasn’t able to go to any talks on this), where [VERY SHORT SUMMARY OF THIS]. Many companies predict so-called "Q-day” ([VERY SHORT FEW WORLD SUMMARY OF THIS]) will occur in roughly the next 5 years [FIND A COUPLE OF SOURCE OF EVIDENCE TO LINK HERE], so we clearly need to start thinking about real-world impact and uses of quantum computers before they start becoming viable for solving real problems.
 
 
 ## Learnings
