@@ -29,7 +29,7 @@ In general re:Invent was a lot of fun, and has been a great opportunity to inter
 
 ## Conference Themes
 
-The big theme of the conference was obviously agentic AI and coding. In fact I’d be surprised if any of the talks *didn’t* mention this, at least in passing. I did some analysis of historical talks to see how different keywords and topics compared to previous years — I won’t post all plots and analysis I explored, but have pasted a few simple plots below which capture some of the main themes. In summary it seems AWS is currently less focused on getting people *to* the cloud (since attendees are now hopefully already bought in and transitioned), and is more focused on convincing customers to actually start utilising these tools and services in anger.
+The big theme of the conference was obviously agentic AI and coding. In fact I’d be surprised if any of the talks *didn’t* mention this, at least in passing. I did a very quick bit of NLP analysis of historical talks to see how different keywords and topics compared to previous years — I won’t share all plots and analysis I explored, but have pasted 3 simple plots which capture some of the main themes. In summary it seems AWS is currently less focused on getting people *to* the cloud (since attendees are now hopefully already bought in and transitioned), and is more focused on convincing customers to actually start utilising these tools and services in anger.
 
 <figure class="word-trend-grid">
   <img src="images/words/agents.png" alt="Frequency of the word 'agents' in AWS re:Invent abstracts, 2024-2026">
