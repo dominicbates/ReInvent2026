@@ -34,15 +34,15 @@ The big theme of the conference was obviously agentic AI and coding. In fact Iâ€
   <figcaption>Usage of the words "agents", "agentcore" and "cloud" within AWS re:Invent abstracts over 2024-2026 (earlier years abstracts not available). Agent-related terms rise sharply while mentions of the cloud fall, which I would propose captures the shift in focus from infrastructure and getting customers to the cloud and towards utilising these agentic and AI-based services.</figcaption>
 </figure>
 
-The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but I also made sure I attended talks to get an understanding of how teams are utilising agentic coding methods and how businesses have adapted to this way of working. Hopefully many of these learnings will have relevance to a range of individuals (not just data scientists).
+The talks I chose to attend were naturally biased towards my interests as a data scientist / researcher, but I also made sure I attended talks to get an understanding of how teams are utilising agentic coding methods and how businesses have adapted to this way of working.
 
-Below, I have broken down the talks I attended into a few main categories:
+In this section, I have broken down the talks I attended into a few main categories:
 - Agents & Agentic Engineering
 - Bespoke AI for Customer Problems (i.e. data science and research)
 - Quantum Computing
 - Cloud & HPC
 
-I have focused just on the talks themselves, and the learnings are presented later, in the [Learnings](#learnings) section.
+The learnings from these talks specifically, are shown in the [Learnings](#learnings) section.
 
 ### Agents & Agentic Engineering
 
