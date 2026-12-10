@@ -3,9 +3,13 @@ layout: home
 title: AWS re:Invent Blog & Learnings
 ---
 
-This page summarises some of my experiences and learnings at AWS re:Invent 2026. Throughout the week, I saw some very interesting talks and chatted with a wide range of different people — I thought I would try in this page to summarise what I think are some of the main insights and learnings we can take home as researchers, engineers and/or leaders. I have also added detailed summaries of all the talks I went to for anyone looking for more detail on these.
+This page summarises some of my experiences and learnings at AWS re:Invent 2026. Throughout the week, I saw some very interesting talks and chatted with a wide range of different people — I thought I would try in this page to summarise what I think are some of the main insights and learnings we can take home as researchers, engineers and/or leaders.
 
-**Page Contents:** [Key Takeaways](#key-takeaways) · [Introduction (What is re:Invent?)](#what-is-aws-reinvent) · [Conference Themes](#conference-themes) · [Learnings](#learnings) · [Talks Index](#talks-index)
+I have also added detailed summaries of all the talks I went to for anyone looking for more detail on these.
+
+**In a hurry?** If you just want the learnings from the conference rather than the full write-up, skip straight to the [Learnings](#learnings) section.
+
+**Page Contents:** [Introduction (What is re:Invent?)](#what-is-aws-reinvent) · [Conference Themes](#conference-themes) · [Learnings](#learnings) · [Talks Index](#talks-index)
 
 <a id="what-is-aws-reinvent"></a>
 ## Introduction *(What is re:Invent?)*
@@ -40,7 +44,7 @@ In this section, I have broken down the talks I attended into a few main categor
 - Agents & Agentic Engineering
 - Bespoke AI for Customer Problems (i.e. data science and research)
 - Quantum Computing
-- Cloud & HPC
+- High-Performance Computing (HPC) and Cloud Services
 
 The learnings from these talks specifically, are shown in the [Learnings](#learnings) section.
 
@@ -60,7 +64,7 @@ Mastercard presented a very interesting summary ([Mastercard: Training a large t
 
 There was also a talk from Diligent Robotics who build [“Moxi”](https://www.diligentrobots.com/moxi) — an autonomous robot which can open doors and deliver hospital equipment and supplies throughout the hospital. They described a 10-week research project building ["world models"](world-models-robots.md) (models that learn how a scene or system evolves over time, letting a robot predict what happens next and plan accordingly), talking through their modelling steps, optimisation, troubleshooting and lessons learned. This talk, along with the Mastercard presentation were great examples of how a pragmatic scientific approach to data science and modelling helps build models which add value in production (and don’t just sit on the shelf).
 
-AWS presented a couple more research-focused talks from their internal researchers. For example, a discussion of how they have applied preference modelling to their LLM output ([Modeling Human Preference: Pairwise Battles to Agentic Systems](human-preference.md)). They learn a small set of interpretable "traits" from hundreds of thousands of pairwise comparisons to explain *why* one response is preferred over another, then reuse these as rewards, judges and leaderboard dimensions. A neat way to make preference data actionable, though it models the population average and leans heavily on LLM judgement. I also went to a different talk around how they have used "neurosymbolic AI” as part of AWS green light ([How neurosymbolic AI formalizes natural language into verifiable logic](neurosymbolic-ai.md)). They combine LLMs, which turn natural-language policies into logic, with symbolic solvers that check and enforce that logic, and use this to vet agent actions. This was interesting, however I think there are still some potential concerns and would think of AWS green light as something to catch *most instances* of agents misbehaving, but not a foolproof solution.
+AWS presented a couple more research-focused talks from their internal researchers. For example, a discussion of how they have applied preference modelling to their large language model (LLM) output ([Modeling Human Preference: Pairwise Battles to Agentic Systems](human-preference.md)). They learn a small set of interpretable "traits" from hundreds of thousands of pairwise comparisons to explain *why* one response is preferred over another, then reuse these as rewards, judges and leaderboard dimensions. A neat way to make preference data actionable, though it models the population average and leans heavily on LLM judgement. I also went to a different talk around how they have used "neurosymbolic AI” as part of AWS green light ([How neurosymbolic AI formalizes natural language into verifiable logic](neurosymbolic-ai.md)). They combine LLMs, which turn natural-language policies into logic, with symbolic solvers that check and enforce that logic, and use this to vet agent actions. This was interesting, however I think there are still some potential concerns and would think of AWS green light as something to catch *most instances* of agents misbehaving, but not a foolproof solution.
 
 ### Quantum Computing
 
@@ -71,11 +75,11 @@ The second talk ([Building better quantum computers with digital twins](quantum-
 Quantum secure encryption was another relevant topic (although I wasn’t able to go to any talks on this), where the concern is that encrypted data recorded today could be decrypted once large-scale quantum computers arrive. Many companies predict so-called "Q-day” (the point where a quantum computer can break widely used encryption such as RSA-2048) will occur in roughly the next 5-10 years ([Forrester](https://www.forrester.com/blogs/practical-quantum-computing-by-2030-is-likely-and-so-is-q-day/); [Global Risk Institute](https://globalriskinstitute.org/mp-files/pdf-quantum-threat-timeline-report-2025.pdf/)), so we clearly need to start thinking about real-world impact and uses of quantum computers before they start becoming viable for solving real problems.
 
 
-### Cloud & HPC
+### HPC and Cloud Services
 
 I went to a talk on [In-Country HPC: How TGS processes seismic data on AWS Brazil](seismic-data-brazil.md), where they discussed processing huge seismic datasets (100TB to 1PB per survey, and ~8PB from Brazil alone) on AWS. They talked through migrating their GPU-heavy pipeline, the pain of moving petabytes of data, re-architecting around S3 and buying capacity in blocks, and finished with an open discussion with the audience. This was a great example of transitioning real complex scientific workflows into the cloud, and how profiling and optimising the CPU/GPU balance can produce significant value.
 
-There were also a number of keynotes. Much of this was marketing, but AWS did announce a few new services, notably a new open-weight foundational model, [Amazon Ergo](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/), which *they claim* has performance similar to SOTA open-source Chinese models, along with some other services:
+There were also a number of keynotes. Much of this was marketing, but AWS did announce a few new services, notably a new open-weight foundational model, [Amazon Ergo](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/), which *they claim* has performance similar to state-of-the-art (SOTA) open-source Chinese models, along with some other services:
 - **AWS Greenlight** (preview): automated reasoning that turns plain-language rules into deterministic checks on agent actions, enforced outside the agent.
 - **AWS Context** (GA): a shared "context graph" of business terms, data and rules that agents can query.
 - **AWS IAM for Agents** (preview): per-agent identities and permissions.
@@ -95,19 +99,26 @@ These are my suggested learnings, based on the talks I attended, and the convers
 
 ### For data scientists and ML engineers
 As a data scientist and researcher, there are a few things I would propose we should learn from the talks I saw, some of which I will certainly be seeing how I can adopt in future projects.
-- **Good quality scientific exploration produces the most useful outputs**: We saw across many talks some great examples of how a good quality scientific methodology produces quality output. By this, I mean things such as: making sure you **start simple**, building understanding before jumping in to maximum complexity, exploring the solution via a **thoughtful and scientific** approach (building understanding and trust for each part of the solution), **evaluating methods properly** and with careful consideration of the real use-cases (not just picking some off-the-shelf metrics and optimising). I believe these are the kind of things which differentiate useful data science output from poorly-performing PoCs which sit on the shelf and fail to be ever brought into production ([Mastercard](large-transaction-model.md), [Diligent Robotics](world-models-robots.md)).
+- **Good quality scientific exploration produces the most useful outputs**: We saw across many talks some great examples of how a good quality scientific methodology produces quality output. By this, I mean things such as:
+  - **Start simple**: build understanding before jumping in to maximum complexity.
+  - **Explore thoughtfully and scientifically**: build understanding and trust for each part of the solution.
+  - **Evaluate methods properly**: consider the real use-cases, rather than picking some off-the-shelf metrics and optimising.
+
+  I believe these are the kind of things which differentiate useful data science output from poorly-performing proofs of concept (PoCs) which sit on the shelf and fail to be ever brought into production ([Mastercard](large-transaction-model.md), [Diligent Robotics](world-models-robots.md)).
 - **A small amount of profiling can save a lot of time**: A small amount of time spent optimising engineering elements (e.g. analysing GPU usage, latency, memory) for large training runs or pipelines can save time in the long run (e.g. faster training, easier scaling, smaller compute costs), although I do note that this should be balanced with making sure we are still spending most of the time thinking about solving the *real problem* (not pure engineering and architecture; see [seismic](seismic-data-brazil.md) and [robotics](world-models-robots.md)).
 - **Agents for data science and ML**: We *should* be utilising AI and Agent tools for projects to improve our efficiency and deliver more customer value, however we need to be careful about making sure the human is still in the loop and we do not end up producing worse output as a result (see below).
 
 <a id="for-engineering-and-engineering-strategy"></a>
 ### For engineering and engineering strategy *(i.e. agentic coding strategy)*
 
-The speakers I most engaged with and respected presented a pragmatic view, understanding that in many real-world industries, we have to deal with complex requirements, present, explain and discuss complex elements of the codebase with customers, and take into account domain knowledge not easy to access by an agent. This points towards an agentic workflow where agents are writing the code and perhaps even performing some reviews, however a human is still there to provide customer understanding, build deep knowledge of the inner workings of the project, question assumptions, and present back to customers. I think a few learnings which were also supported by many speakers include:
+The speakers I most engaged with and respected presented a pragmatic view, understanding that in many real-world industries, we have to deal with complex requirements, present, explain and discuss complex elements of the codebase with customers, and take into account domain knowledge not easy to access by an agent.
+
+This points towards an agentic workflow where agents are writing the code and perhaps even performing some reviews, however a human is still there to provide customer understanding, build deep knowledge of the inner workings of the project, question assumptions, and present back to customers. I think a few learnings which were also supported by many speakers include:
 - **Roll out slowly with champions**: Start with 1 or 2 teams or individuals who can make mistakes and establish practices, demonstrate value, and share the learnings with those throughout the company and in other teams ([agentic coding](agentic-coding.md)).
 - **Increase automation gradually**: Do not fully automate all elements of the engineering pipeline from the beginning, but rather gradually automate elements and learn what works and what doesn’t, and what balance of automation vs human decision works best ([agentic coding](agentic-coding.md), [Kiro](mastering-agentic-development.md)).
 - **Take time establishing the framework**: The agent setup and workflow is much more important than the specific models or harness used. E.g. what context do we need to provide to the agents? What skills and tools do the agents need to have access to in order to perform their task? How do we ensure this fits into our teams' ways of working ([agentic coding](agentic-coding.md), [Kiro](mastering-agentic-development.md))?
-- **Build shared standards and a central capabilities repo; avoid fragmentation**: Build centralised repos for useful skills, tools, context and workflows within teams or projects. Requirements will not be the same across all teams, however building centralised hubs for agents can be extremely useful. (MCP, skills marketplace; see [Kiro](mastering-agentic-development.md) and [agentic coding](agentic-coding.md)).
-- **Tests are more important than ever**: We should be thinking carefully about what tests or evals we require and should be deeply involved in this process. This is a great way of building confidence that code is working as expected ([agentic coding](agentic-coding.md)).
+- **Build shared standards and a central capabilities repo; avoid fragmentation**: Build centralised repos for useful skills, tools, context and workflows within teams or projects. Requirements will not be the same across all teams, however building centralised hubs for agents can be extremely useful. (Model Context Protocol (MCP), skills marketplace; see [Kiro](mastering-agentic-development.md) and [agentic coding](agentic-coding.md)).
+- **Tests are more important than ever**: We should be thinking carefully about what tests or evaluations (evals) we require and should be deeply involved in this process. This is a great way of building confidence that code is working as expected ([agentic coding](agentic-coding.md)).
 - **Retain codebase knowledge, even though agents write the code**: A quote that was discussed (which I fully agreed with) was — “If you were woken up in the middle of the night by the CEO and asked ‘How does this component work?’ you should be able to answer.” ([agentic coding](agentic-coding.md)).
 
 I think AWS engineers perhaps sometimes misunderstand some elements of engineering in industry (e.g. they typically work on brand new projects, have access to all cloud services, no legacy code, no complex policy requirements, well-understood requirements, little customer interaction, no sensitive use-cases). Since consulting as part of the engineering role will become increasingly important, we need to make sure we are striking the balance between gaining efficiency and improvements in code quality, while retaining knowledge and ensuring we are not outputting "slop”. (Cynically, I would also say AWS have a slightly vested interest in everyone using complex multi-agent software factories, as this is a great way for customers to spin up costs and ensure customers lose track of spend!)
@@ -125,14 +136,14 @@ I could think of a couple of other things worth bringing out:
 
 This is not an exhaustive list of all the talks (there were also keynotes and other discussions), but I have included summaries of the ones I found most interesting and where there are potential learnings.
 
-| Day | Talk | Theme | Why it matters | Link |
-|---|---|---|---|---|
-| 1 | Modeling Human Preference: Pairwise Battles to Agentic Systems | Bespoke AI / Research | Turns pairwise preferences into interpretable traits for evaluation and rewards. | [Summary](human-preference.md) |
-| 1 | Mastercard: Training a large transaction model on billions of transactions | Bespoke AI / Research | Shows foundation models replacing thousands of bespoke models on specialised data. | [Summary](large-transaction-model.md) |
-| 1 | In-Country HPC: How TGS processes seismic data on AWS Brazil | Cloud / HPC | Cost, data locality and CPU/GPU balancing when moving HPC to the cloud. | [Summary](seismic-data-brazil.md) |
-| 2 | How AI agents are changing the way engineering teams work | Agents & Agentic Engineering | Pragmatic playbook for enterprise-wide agent adoption with humans accountable. | [Summary](agentic-coding.md) |
-| 3 | Quantum Error Correction - Progress, Hardware, and What's Next | Quantum Computing | Where QEC is, the milestones, and the physical-qubit overhead involved. | [Summary](quantum-error-correction.md) |
-| 3 | World models for indoor robots: what breaks and why | Bespoke AI / Research | A template for rigorous, evaluation-first applied ML. | [Summary](world-models-robots.md) |
-| 4 | Mastering agentic development: skills, custom agents, and steering | Agents & Agentic Engineering | Skills, custom agents and the "outer loop" software factory. | [Summary](mastering-agentic-development.md) |
-| 4 | Building better quantum computers with digital twins | Quantum Computing | Monte Carlo simulation makes hardware-scale quantum modelling tractable. | [Summary](quantum-digital-twins.md) |
-| 5 | How neurosymbolic AI formalizes natural language into verifiable logic | Bespoke AI / Research | LLMs plus symbolic solvers to vet agent behaviour with verifiable logic. | [Summary](neurosymbolic-ai.md) |
+| Day | Talk | Theme | Why it matters |
+|---|---|---|---|
+| 1 | [Modeling Human Preference: Pairwise Battles to Agentic Systems](human-preference.md) | Bespoke AI / Research | Turns pairwise preferences into interpretable traits for evaluation and rewards. |
+| 1 | [Mastercard: Training a large transaction model on billions of transactions](large-transaction-model.md) | Bespoke AI / Research | Shows foundation models replacing thousands of bespoke models on specialised data. |
+| 1 | [In-Country HPC: How TGS processes seismic data on AWS Brazil](seismic-data-brazil.md) | Cloud / HPC | Cost, data locality and CPU/GPU balancing when moving HPC to the cloud. |
+| 2 | [How AI agents are changing the way engineering teams work](agentic-coding.md) | Agents & Agentic Engineering | Pragmatic playbook for enterprise-wide agent adoption with humans accountable. |
+| 3 | [Quantum Error Correction - Progress, Hardware, and What's Next](quantum-error-correction.md) | Quantum Computing | Where QEC is, the milestones, and the physical-qubit overhead involved. |
+| 3 | [World models for indoor robots: what breaks and why](world-models-robots.md) | Bespoke AI / Research | A template for rigorous, evaluation-first applied ML. |
+| 4 | [Mastering agentic development: skills, custom agents, and steering](mastering-agentic-development.md) | Agents & Agentic Engineering | Skills, custom agents and the "outer loop" software factory. |
+| 4 | [Building better quantum computers with digital twins](quantum-digital-twins.md) | Quantum Computing | Monte Carlo simulation makes hardware-scale quantum modelling tractable. |
+| 5 | [How neurosymbolic AI formalizes natural language into verifiable logic](neurosymbolic-ai.md) | Bespoke AI / Research | LLMs plus symbolic solvers to vet agent behaviour with verifiable logic. |
